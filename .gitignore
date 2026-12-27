@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local configuration and secrets
+.env
+
+# Runtime data: databases, vector index, uploads, downloaded models
+var/
+
+# Collected static files
+staticfiles/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+.claude/

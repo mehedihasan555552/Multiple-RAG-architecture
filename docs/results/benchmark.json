@@ -1,0 +1,4050 @@
+{
+ "reasoner": "local",
+ "split": "test",
+ "kinds": [
+  "Plain fact",
+  "Different wording",
+  "Exact reference",
+  "Several parts",
+  "Relationships",
+  "Counts and totals",
+  "Charts, scans, recordings",
+  "Not in the documents"
+ ],
+ "architectures": {
+  "naive": {
+   "name": "Naive RAG",
+   "solved": {
+    "Plain fact": 6,
+    "Different wording": 5,
+    "Exact reference": 4,
+    "Several parts": 3,
+    "Relationships": 2,
+    "Counts and totals": 1,
+    "Charts, scans, recordings": 6,
+    "Not in the documents": 5
+   },
+   "total": 32,
+   "median_ms": 72
+  },
+  "advanced": {
+   "name": "Advanced RAG",
+   "solved": {
+    "Plain fact": 6,
+    "Different wording": 4,
+    "Exact reference": 6,
+    "Several parts": 4,
+    "Relationships": 1,
+    "Counts and totals": 1,
+    "Charts, scans, recordings": 6,
+    "Not in the documents": 5
+   },
+   "total": 33,
+   "median_ms": 281
+  },
+  "modular": {
+   "name": "Modular RAG",
+   "solved": {
+    "Plain fact": 6,
+    "Different wording": 5,
+    "Exact reference": 6,
+    "Several parts": 5,
+    "Relationships": 5,
+    "Counts and totals": 6,
+    "Charts, scans, recordings": 6,
+    "Not in the documents": 5
+   },
+   "total": 44,
+   "median_ms": 86
+  },
+  "agentic": {
+   "name": "Agentic RAG",
+   "solved": {
+    "Plain fact": 6,
+    "Different wording": 5,
+    "Exact reference": 6,
+    "Several parts": 5,
+    "Relationships": 5,
+    "Counts and totals": 6,
+    "Charts, scans, recordings": 6,
+    "Not in the documents": 5
+   },
+   "total": 44,
+   "median_ms": 88
+  },
+  "graph": {
+   "name": "Graph RAG",
+   "solved": {
+    "Plain fact": 5,
+    "Different wording": 5,
+    "Exact reference": 4,
+    "Several parts": 4,
+    "Relationships": 6,
+    "Counts and totals": 1,
+    "Charts, scans, recordings": 6,
+    "Not in the documents": 2
+   },
+   "total": 33,
+   "median_ms": 88
+  },
+  "corrective": {
+   "name": "Corrective RAG",
+   "solved": {
+    "Plain fact": 6,
+    "Different wording": 5,
+    "Exact reference": 6,
+    "Several parts": 3,
+    "Relationships": 2,
+    "Counts and totals": 1,
+    "Charts, scans, recordings": 6,
+    "Not in the documents": 5
+   },
+   "total": 34,
+   "median_ms": 208
+  },
+  "self": {
+   "name": "Self-RAG",
+   "solved": {
+    "Plain fact": 6,
+    "Different wording": 5,
+    "Exact reference": 4,
+    "Several parts": 3,
+    "Relationships": 2,
+    "Counts and totals": 1,
+    "Charts, scans, recordings": 6,
+    "Not in the documents": 6
+   },
+   "total": 33,
+   "median_ms": 231
+  },
+  "adaptive": {
+   "name": "Adaptive RAG",
+   "solved": {
+    "Plain fact": 6,
+    "Different wording": 5,
+    "Exact reference": 6,
+    "Several parts": 5,
+    "Relationships": 5,
+    "Counts and totals": 6,
+    "Charts, scans, recordings": 6,
+    "Not in the documents": 5
+   },
+   "total": 44,
+   "median_ms": 112
+  },
+  "multimodal": {
+   "name": "Multimodal RAG",
+   "solved": {
+    "Plain fact": 6,
+    "Different wording": 5,
+    "Exact reference": 6,
+    "Several parts": 5,
+    "Relationships": 2,
+    "Counts and totals": 1,
+    "Charts, scans, recordings": 6,
+    "Not in the documents": 5
+   },
+   "total": 36,
+   "median_ms": 369
+  }
+ },
+ "use_cases": [
+  {
+   "architecture": "naive",
+   "name": "PDF chatbot",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "naive",
+   "name": "Basic company knowledge assistant",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "naive",
+   "name": "Documentation Q&A",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "advanced",
+   "name": "Enterprise knowledge base",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "advanced",
+   "name": "Legal document search",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "advanced",
+   "name": "Banking policy assistant",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "modular",
+   "name": "Multi-domain AI platform",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "modular",
+   "name": "Enterprise assistant",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "modular",
+   "name": "SQL, vector search and knowledge graph combined",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "agentic",
+   "name": "AI research assistant",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "agentic",
+   "name": "Financial analysis",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "agentic",
+   "name": "Complex document comparison",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "agentic",
+   "name": "Investigative system",
+   "checks": 2,
+   "passed": true
+  },
+  {
+   "architecture": "graph",
+   "name": "Financial relationship analysis",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "graph",
+   "name": "Fraud investigation",
+   "checks": 2,
+   "passed": true
+  },
+  {
+   "architecture": "graph",
+   "name": "Supply chain dependencies",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "graph",
+   "name": "Organizational knowledge discovery",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "corrective",
+   "name": "Legal AI",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "corrective",
+   "name": "Regulatory research",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "corrective",
+   "name": "Enterprise knowledge system",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "corrective",
+   "name": "Application requiring reliable evidence",
+   "checks": 2,
+   "passed": true
+  },
+  {
+   "architecture": "self",
+   "name": "Intelligent knowledge assistant",
+   "checks": 2,
+   "passed": true
+  },
+  {
+   "architecture": "self",
+   "name": "Research application",
+   "checks": 1,
+   "passed": true
+  },
+  {
+   "architecture": "self",
+   "name": "Evidence-based question answering",
+   "checks": 2,
+   "passed": true
+  },
+  {
+   "architecture": "adaptive",
+   "name": "Enterprise AI platform",
+   "checks": 5,
+   "passed": true
+  },
+  {
+   "architecture": "adaptive",
+   "name": "Multi-domain assistant",
+   "checks": 3,
+   "passed": true
+  },
+  {
+   "architecture": "adaptive",
+   "name": "Intelligent customer support",
+   "checks": 3,
+   "passed": true
+  },
+  {
+   "architecture": "multimodal",
+   "name": "Financial reports",
+   "checks": 3,
+   "passed": true
+  },
+  {
+   "architecture": "multimodal",
+   "name": "Scientific research papers",
+   "checks": 2,
+   "passed": true
+  },
+  {
+   "architecture": "multimodal",
+   "name": "Technical manuals",
+   "checks": 3,
+   "passed": true
+  },
+  {
+   "architecture": "multimodal",
+   "name": "Scanned documents",
+   "checks": 1,
+   "passed": true
+  }
+ ],
+ "outcomes": [
+  {
+   "architecture": "naive",
+   "kind": "Plain fact",
+   "question": "How many days per week can staff work from home?",
+   "answer": "Staff may work from home up to three days per week. [1]",
+   "problems": [],
+   "duration_ms": 104
+  },
+  {
+   "architecture": "naive",
+   "kind": "Plain fact",
+   "question": "How long are security logs kept?",
+   "answer": "Security logs are kept for 400 days. [1]",
+   "problems": [],
+   "duration_ms": 102
+  },
+  {
+   "architecture": "naive",
+   "kind": "Plain fact",
+   "question": "How many items does a list endpoint return per page?",
+   "answer": "List endpoints return 50 items per page. [1]",
+   "problems": [],
+   "duration_ms": 108
+  },
+  {
+   "architecture": "naive",
+   "kind": "Plain fact",
+   "question": "How much did free cash flow reach in the investor report?",
+   "answer": "Free cash flow reached 83 million dollars. [1]",
+   "problems": [],
+   "duration_ms": 196
+  },
+  {
+   "architecture": "naive",
+   "kind": "Plain fact",
+   "question": "How many pumps took part in the predictive maintenance trial?",
+   "answer": "The trial followed 64 pumps at nine customer sites for nine months. [1] Maintenance visits fell from 6.1 to 4.4 per pump. [2]",
+   "problems": [],
+   "duration_ms": 66
+  },
+  {
+   "architecture": "naive",
+   "kind": "Plain fact",
+   "question": "What bolt torque does the HX-200 need during installation?",
+   "answer": "Tighten the four housing bolts to 12 newton metres in a cross pattern. [1]",
+   "problems": [],
+   "duration_ms": 112
+  },
+  {
+   "architecture": "naive",
+   "kind": "Different wording",
+   "question": "Is there money for taking a training course?",
+   "answer": "Every employee has a learning budget of 1,200 dollars per year for courses, books and conferences. [1]",
+   "problems": [],
+   "duration_ms": 66
+  },
+  {
+   "architecture": "naive",
+   "kind": "Different wording",
+   "question": "Where does the firm settle legal fights with Meridian?",
+   "answer": "Disputes are resolved by arbitration in London. [1]",
+   "problems": [],
+   "duration_ms": 93
+  },
+  {
+   "architecture": "naive",
+   "kind": "Different wording",
+   "question": "Does the polymer layer survive hot water?",
+   "answer": "The polymer coating softens above 140 degrees and is not suitable for hot water pumps. [1]",
+   "problems": [],
+   "duration_ms": 75
+  },
+  {
+   "architecture": "naive",
+   "kind": "Different wording",
+   "question": "What should I send along when something breaks under guarantee?",
+   "answer": "Open a warranty claim in the customer portal and attach a photo of the serial number plate. [1]",
+   "problems": [],
+   "duration_ms": 125
+  },
+  {
+   "architecture": "naive",
+   "kind": "Different wording",
+   "question": "How big can a bank transfer be today before extra checks kick in at Verden?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"10,000 euros\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 113
+  },
+  {
+   "architecture": "naive",
+   "kind": "Different wording",
+   "question": "What caused the false warnings during the sensor study?",
+   "answer": "Twelve percent of the alerts were false alarms, most of them caused by loose mounting brackets. [1]",
+   "problems": [],
+   "duration_ms": 76
+  },
+  {
+   "architecture": "naive",
+   "kind": "Exact reference",
+   "question": "What does section 14.1 say?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"three years\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 6
+  },
+  {
+   "architecture": "naive",
+   "kind": "Exact reference",
+   "question": "What does Article 6 require?",
+   "answer": "Personal data of residents must be stored inside the Union. [1] A copy may be kept elsewhere only for disaster recovery and only in encrypted form. [1]",
+   "problems": [],
+   "duration_ms": 57
+  },
+  {
+   "architecture": "naive",
+   "kind": "Exact reference",
+   "question": "What does Article 23 say?",
+   "answer": "Infringements are punished with fines of up to 3 percent of annual worldwide turnover. [1]",
+   "problems": [],
+   "duration_ms": 53
+  },
+  {
+   "architecture": "naive",
+   "kind": "Exact reference",
+   "question": "What does error E-17 mean?",
+   "answer": "Error E-17 means that the pump is running dry. [1]",
+   "problems": [],
+   "duration_ms": 21
+  },
+  {
+   "architecture": "naive",
+   "kind": "Exact reference",
+   "question": "What was changed in CHG-4475?",
+   "answer": "CHG-4475 restored the previous connection limit. [1] It was approved by Tomas Lindqvist on 14 March 2025. [1]",
+   "problems": [],
+   "duration_ms": 20
+  },
+  {
+   "architecture": "naive",
+   "kind": "Exact reference",
+   "question": "What does clause 14.2 say?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"ninety days\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 10
+  },
+  {
+   "architecture": "naive",
+   "kind": "Several parts",
+   "question": "Compare the late delivery penalty and the scope of the Nordwind and Castellan agreements.",
+   "answer": "For late delivery, Nordwind Components pays a penalty of 2 percent of the order value for each week of delay, up to a maximum of 10 percent. [1] Invoices are payable within 45 days of receipt. [2] For late delivery, Castellan Drives pays a penalty of 1 percent of the order value for each week of delay, up to a maximum of 5 percent. [3] Invoices are payable within 30 days of receipt. [4]",
+   "problems": [
+    "the answer lacks \"controllers and sensors\"",
+    "the answer lacks \"electric motors\""
+   ],
+   "duration_ms": 65
+  },
+  {
+   "architecture": "naive",
+   "kind": "Several parts",
+   "question": "How did the number of employees change between 2024 and 2025?",
+   "answer": "Halcyon Industries employed 2,310 people at the end of 2024. [1] Halcyon Industries employed 2,480 people at the end of 2025. [2]",
+   "problems": [],
+   "duration_ms": 38
+  },
+  {
+   "architecture": "naive",
+   "kind": "Several parts",
+   "question": "How fast must a security incident be reported, and what does error E-31 mean?",
+   "answer": "Suspected security incidents must be reported to the Data Protection Officer (DPO) within one hour of discovery. [1] Error E-31 means that the controller has lost its network connection. [2]",
+   "problems": [],
+   "duration_ms": 82
+  },
+  {
+   "architecture": "naive",
+   "kind": "Several parts",
+   "question": "Which account received money from ACC-1042, and who holds it?",
+   "answer": "Account ACC-1042 transferred 48,000 dollars to account ACC-3310. [1] Account ACC-1042 is held by Larkfield Trading. [2]",
+   "problems": [
+    "the answer lacks \"Omar Haddad\""
+   ],
+   "duration_ms": 139
+  },
+  {
+   "architecture": "naive",
+   "kind": "Several parts",
+   "question": "Compare the layer thickness of the ceramic and polymer coatings.",
+   "answer": "The laboratory coated 40 steel impellers with a ceramic layer of 80 micrometres and exposed them to salt spray at 35 degrees. [1] The ceramic coating cracked in thermal shock tests above 300 degrees. [2] Long-term field data is not available yet. [2] The cost per square metre of the polymer coating is 19 dollars, including surface preparation. [3]",
+   "problems": [
+    "the answer lacks \"120 micrometres\""
+   ],
+   "duration_ms": 82
+  },
+  {
+   "architecture": "naive",
+   "kind": "Several parts",
+   "question": "What is the restocking fee, and how long does a pump take to ship?",
+   "answer": "A restocking fee of 10 percent applies to opened packages. [1] Pumps are built to order and ship in four to six weeks. [2]",
+   "problems": [],
+   "duration_ms": 119
+  },
+  {
+   "architecture": "naive",
+   "kind": "Relationships",
+   "question": "Which products contain parts made by Brightwater Castings?",
+   "answer": "Brightwater Castings manufactures the BC-12 housing. [1]",
+   "problems": [
+    "the answer lacks \"HX-200\""
+   ],
+   "duration_ms": 94
+  },
+  {
+   "architecture": "naive",
+   "kind": "Relationships",
+   "question": "Who does Daniel Osei report to?",
+   "answer": "Daniel Osei reports to Ingrid Solheim. [1]",
+   "problems": [],
+   "duration_ms": 65
+  },
+  {
+   "architecture": "naive",
+   "kind": "Relationships",
+   "question": "Which companies does Acme Holdings control?",
+   "answer": "Elena Marsh owns 80 percent of Acme Holdings. [1] Acme Holdings owns 62 percent of Borealis Shipping. [1] Elena Marsh is a director of Acme Holdings. [2]",
+   "problems": [
+    "the answer lacks \"Corvid Metals\""
+   ],
+   "duration_ms": 66
+  },
+  {
+   "architecture": "naive",
+   "kind": "Relationships",
+   "question": "How are Larkfield Trading and Pinecrest Consulting connected?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"14 Quay Street|Viktor Dahl\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 60
+  },
+  {
+   "architecture": "naive",
+   "kind": "Relationships",
+   "question": "Which systems does Daniel Osei look after?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"Vibration Monitor\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 47
+  },
+  {
+   "architecture": "naive",
+   "kind": "Relationships",
+   "question": "Which systems depend on the Payment Gateway?",
+   "answer": "The Payment Gateway depends on the Ledger Service. [1] The Customer Portal depends on the Payment Gateway. [1]",
+   "problems": [],
+   "duration_ms": 66
+  },
+  {
+   "architecture": "naive",
+   "kind": "Counts and totals",
+   "question": "How many late deliveries did Castellan Drives have in 2024?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"Castellan Drives, late deliveries: 5|5 late|five late\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 7
+  },
+  {
+   "architecture": "naive",
+   "kind": "Counts and totals",
+   "question": "What was the total revenue in Q1 2024?",
+   "answer": "Values shown in the chart: Q1: 173; Q2: 183; Q3: 193; Q4: 201. [1] Revenue reached 640 million dollars in 2024. [2]",
+   "problems": [
+    "the answer lacks \"149\""
+   ],
+   "duration_ms": 68
+  },
+  {
+   "architecture": "naive",
+   "kind": "Counts and totals",
+   "question": "How much did we spend with Castellan Drives in 2025?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"902000|902,000\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 8
+  },
+  {
+   "architecture": "naive",
+   "kind": "Counts and totals",
+   "question": "How many support tickets were about controller faults?",
+   "answer": "Account ACC-7731 logged in from device DEV-12. [1]",
+   "problems": [
+    "the answer lacks \"Controller fault, support tickets: 6|6 |six\""
+   ],
+   "duration_ms": 86
+  },
+  {
+   "architecture": "naive",
+   "kind": "Counts and totals",
+   "question": "How much revenue did the pumps segment make in 2024?",
+   "answer": "Pumps contributed 504 million dollars and services contributed 136 million dollars. [1]",
+   "problems": [],
+   "duration_ms": 29
+  },
+  {
+   "architecture": "naive",
+   "kind": "Counts and totals",
+   "question": "Which supplier do we spend the most with?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"supplier: Castellan Drives, total spend\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 83
+  },
+  {
+   "architecture": "naive",
+   "kind": "Charts, scans, recordings",
+   "question": "How high was revenue in Q4 according to the bar chart?",
+   "answer": "Values shown in the chart: Q1: 173; Q2: 183; Q3: 193; Q4: 201. [1]",
+   "problems": [],
+   "duration_ms": 84
+  },
+  {
+   "architecture": "naive",
+   "kind": "Charts, scans, recordings",
+   "question": "How accurate was the pressure sensor in the results table?",
+   "answer": "Method: Pressure sensor; Accuracy: 88.4 percent; Median detection time: 19 minutes. [1]",
+   "problems": [],
+   "duration_ms": 123
+  },
+  {
+   "architecture": "naive",
+   "kind": "Charts, scans, recordings",
+   "question": "Which tool does the torque table list for the sensor mount?",
+   "answer": "Fastener: Sensor mount; Torque: 4 newton metres; Tool: Hex key 4. [1]",
+   "problems": [],
+   "duration_ms": 141
+  },
+  {
+   "architecture": "naive",
+   "kind": "Charts, scans, recordings",
+   "question": "Where are the goods from the scanned delivery note stored?",
+   "answer": "Stored in: Warehouse 4, row C. [1]",
+   "problems": [],
+   "duration_ms": 84
+  },
+  {
+   "architecture": "naive",
+   "kind": "Charts, scans, recordings",
+   "question": "What did revenue rise to according to the earnings call?",
+   "answer": "Revenue rose to $193 million. [1]",
+   "problems": [],
+   "duration_ms": 114
+  },
+  {
+   "architecture": "naive",
+   "kind": "Charts, scans, recordings",
+   "question": "Which component comes first in the cooling loop diagram?",
+   "answer": "Labels from left to right and top to bottom: HX-350 cooling loop, Intake filter, Booster pump, Heat exchanger, Return valve. [1] Figure 1. [1] Diagram of the cooling loop. [1]",
+   "problems": [],
+   "duration_ms": 97
+  },
+  {
+   "architecture": "naive",
+   "kind": "Not in the documents",
+   "question": "What is the boiling point of copper?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 51
+  },
+  {
+   "architecture": "naive",
+   "kind": "Not in the documents",
+   "question": "How many employees does Verden Bank have?",
+   "answer": "The bank identifies every person who owns 50 percent or more of a corporate customer. [1] The bank identifies every person who owns 25 percent or more of a corporate customer. [2]",
+   "problems": [
+    "it answered without evidence"
+   ],
+   "duration_ms": 53
+  },
+  {
+   "architecture": "naive",
+   "kind": "Not in the documents",
+   "question": "What is the email address of Priya Raman?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 27
+  },
+  {
+   "architecture": "naive",
+   "kind": "Not in the documents",
+   "question": "What does error E-99 mean?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 7
+  },
+  {
+   "architecture": "naive",
+   "kind": "Not in the documents",
+   "question": "How much does the HX-200 weigh?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 92
+  },
+  {
+   "architecture": "naive",
+   "kind": "Not in the documents",
+   "question": "When was Nordwind Components founded?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 48
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Plain fact",
+   "question": "How many days per week can staff work from home?",
+   "answer": "Staff may work from home up to three days per week. [1]",
+   "problems": [],
+   "duration_ms": 801
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Plain fact",
+   "question": "How long are security logs kept?",
+   "answer": "Security logs are kept for 400 days. [1]",
+   "problems": [],
+   "duration_ms": 147
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Plain fact",
+   "question": "How many items does a list endpoint return per page?",
+   "answer": "List endpoints return 50 items per page. [1]",
+   "problems": [],
+   "duration_ms": 423
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Plain fact",
+   "question": "How much did free cash flow reach in the investor report?",
+   "answer": "Free cash flow reached 83 million dollars. [1]",
+   "problems": [],
+   "duration_ms": 427
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Plain fact",
+   "question": "How many pumps took part in the predictive maintenance trial?",
+   "answer": "The trial followed 64 pumps at nine customer sites for nine months. [1] Maintenance visits fell from 6.1 to 4.4 per pump. [2]",
+   "problems": [],
+   "duration_ms": 550
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Plain fact",
+   "question": "What bolt torque does the HX-200 need during installation?",
+   "answer": "Tighten the four housing bolts to 12 newton metres in a cross pattern. [1]",
+   "problems": [],
+   "duration_ms": 477
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Different wording",
+   "question": "Is there money for taking a training course?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"1,200 dollars\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 133
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Different wording",
+   "question": "Where does the firm settle legal fights with Meridian?",
+   "answer": "Disputes are resolved by arbitration in London. [1]",
+   "problems": [],
+   "duration_ms": 284
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Different wording",
+   "question": "Does the polymer layer survive hot water?",
+   "answer": "The polymer coating softens above 140 degrees and is not suitable for hot water pumps. [1]",
+   "problems": [],
+   "duration_ms": 279
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Different wording",
+   "question": "What should I send along when something breaks under guarantee?",
+   "answer": "Open a warranty claim in the customer portal and attach a photo of the serial number plate. [1]",
+   "problems": [],
+   "duration_ms": 283
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Different wording",
+   "question": "How big can a bank transfer be today before extra checks kick in at Verden?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"10,000 euros\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 198
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Different wording",
+   "question": "What caused the false warnings during the sensor study?",
+   "answer": "Twelve percent of the alerts were false alarms, most of them caused by loose mounting brackets. [1]",
+   "problems": [],
+   "duration_ms": 142
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Exact reference",
+   "question": "What does section 14.1 say?",
+   "answer": "The agreement starts on 1 February 2024 and runs for three years. [1] It renews for one year at a time unless a party objects 60 days before the renewal date. [1]",
+   "problems": [],
+   "duration_ms": 248
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Exact reference",
+   "question": "What does Article 6 require?",
+   "answer": "Personal data of residents must be stored inside the Union. [1] A copy may be kept elsewhere only for disaster recovery and only in encrypted form. [1]",
+   "problems": [],
+   "duration_ms": 214
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Exact reference",
+   "question": "What does Article 23 say?",
+   "answer": "Infringements are punished with fines of up to 3 percent of annual worldwide turnover. [1]",
+   "problems": [],
+   "duration_ms": 166
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Exact reference",
+   "question": "What does error E-17 mean?",
+   "answer": "Error E-17 means that the pump is running dry. [1]",
+   "problems": [],
+   "duration_ms": 245
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Exact reference",
+   "question": "What was changed in CHG-4475?",
+   "answer": "CHG-4475 restored the previous connection limit. [1] It was approved by Tomas Lindqvist on 14 March 2025. [1]",
+   "problems": [],
+   "duration_ms": 218
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Exact reference",
+   "question": "What does clause 14.2 say?",
+   "answer": "Either party may terminate the agreement without cause by giving ninety days written notice. [1] Fees for work completed before the termination date remain payable. [1]",
+   "problems": [],
+   "duration_ms": 227
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Several parts",
+   "question": "Compare the late delivery penalty and the scope of the Nordwind and Castellan agreements.",
+   "answer": "For late delivery, Nordwind Components pays a penalty of 2 percent of the order value for each week of delay, up to a maximum of 10 percent. [1] Nordwind Components delivers electronic controllers and sensors to Halcyon Industries under this agreement. [2] For late delivery, Castellan Drives pays a penalty of 1 percent of the order value for each week of delay, up to a maximum of 5 percent. [3] Castellan Drives delivers electric motors to Halcyon Industries under this agreement. [4]",
+   "problems": [],
+   "duration_ms": 1349
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Several parts",
+   "question": "How did the number of employees change between 2024 and 2025?",
+   "answer": "Halcyon Industries employed 2,310 people at the end of 2024. [1] Halcyon Industries employed 2,480 people at the end of 2025. [2]",
+   "problems": [],
+   "duration_ms": 911
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Several parts",
+   "question": "How fast must a security incident be reported, and what does error E-31 mean?",
+   "answer": "Suspected security incidents must be reported to the Data Protection Officer (DPO) within one hour of discovery. [1] Not found in the knowledge base: what does error E-31 mean.",
+   "problems": [
+    "the answer lacks \"network connection\""
+   ],
+   "duration_ms": 252
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Several parts",
+   "question": "Which account received money from ACC-1042, and who holds it?",
+   "answer": "Account ACC-1042 transferred 48,000 dollars to account ACC-3310. [1] Account ACC-1042 is held by Larkfield Trading. [2]",
+   "problems": [
+    "the answer lacks \"Omar Haddad\""
+   ],
+   "duration_ms": 927
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Several parts",
+   "question": "Compare the layer thickness of the ceramic and polymer coatings.",
+   "answer": "The laboratory coated 40 steel impellers with a ceramic layer of 80 micrometres and exposed them to salt spray at 35 degrees. [1] The ceramic coating cracked in thermal shock tests above 300 degrees. [2] Long-term field data is not available yet. [2] The coating kept its colour and stayed flexible. [3] The laboratory coated 40 steel impellers with an epoxy polymer layer of 120 micrometres and exposed them to salt spray at 35 degrees. [4]",
+   "problems": [],
+   "duration_ms": 846
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Several parts",
+   "question": "What is the restocking fee, and how long does a pump take to ship?",
+   "answer": "A restocking fee of 10 percent applies to opened packages. [1] Pumps are built to order and ship in four to six weeks. [2]",
+   "problems": [],
+   "duration_ms": 1353
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Relationships",
+   "question": "Which products contain parts made by Brightwater Castings?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"HX-200\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 376
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Relationships",
+   "question": "Who does Daniel Osei report to?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"Ingrid Solheim\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 179
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Relationships",
+   "question": "Which companies does Acme Holdings control?",
+   "answer": "Elena Marsh owns 80 percent of Acme Holdings. [1] Acme Holdings owns 62 percent of Borealis Shipping. [1] Elena Marsh is a director of Acme Holdings. [2]",
+   "problems": [
+    "the answer lacks \"Corvid Metals\""
+   ],
+   "duration_ms": 387
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Relationships",
+   "question": "How are Larkfield Trading and Pinecrest Consulting connected?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"14 Quay Street|Viktor Dahl\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 345
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Relationships",
+   "question": "Which systems does Daniel Osei look after?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"Vibration Monitor\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 352
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Relationships",
+   "question": "Which systems depend on the Payment Gateway?",
+   "answer": "The Payment Gateway depends on the Ledger Service. [1] The Customer Portal depends on the Payment Gateway. [1]",
+   "problems": [],
+   "duration_ms": 210
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Counts and totals",
+   "question": "How many late deliveries did Castellan Drives have in 2024?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"Castellan Drives, late deliveries: 5|5 late|five late\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 139
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Counts and totals",
+   "question": "What was the total revenue in Q1 2024?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"149\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 123
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Counts and totals",
+   "question": "How much did we spend with Castellan Drives in 2025?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"902000|902,000\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 309
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Counts and totals",
+   "question": "How many support tickets were about controller faults?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"Controller fault, support tickets: 6|6 |six\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 87
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Counts and totals",
+   "question": "How much revenue did the pumps segment make in 2024?",
+   "answer": "Pumps contributed 504 million dollars and services contributed 136 million dollars. [1]",
+   "problems": [],
+   "duration_ms": 124
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Counts and totals",
+   "question": "Which supplier do we spend the most with?",
+   "answer": "The liability cap is 2 million dollars per contract year. [1]",
+   "problems": [
+    "the answer lacks \"supplier: Castellan Drives, total spend\""
+   ],
+   "duration_ms": 343
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Charts, scans, recordings",
+   "question": "How high was revenue in Q4 according to the bar chart?",
+   "answer": "Values shown in the chart: Q1: 173; Q2: 183; Q3: 193; Q4: 201. [1]",
+   "problems": [],
+   "duration_ms": 308
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Charts, scans, recordings",
+   "question": "How accurate was the pressure sensor in the results table?",
+   "answer": "Method: Pressure sensor; Accuracy: 88.4 percent; Median detection time: 19 minutes. [1]",
+   "problems": [],
+   "duration_ms": 412
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Charts, scans, recordings",
+   "question": "Which tool does the torque table list for the sensor mount?",
+   "answer": "Fastener: Sensor mount; Torque: 4 newton metres; Tool: Hex key 4. [1]",
+   "problems": [],
+   "duration_ms": 400
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Charts, scans, recordings",
+   "question": "Where are the goods from the scanned delivery note stored?",
+   "answer": "Stored in: Warehouse 4, row C. [1]",
+   "problems": [],
+   "duration_ms": 265
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Charts, scans, recordings",
+   "question": "What did revenue rise to according to the earnings call?",
+   "answer": "Revenue rose to $193 million. [1]",
+   "problems": [],
+   "duration_ms": 323
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Charts, scans, recordings",
+   "question": "Which component comes first in the cooling loop diagram?",
+   "answer": "Labels from left to right and top to bottom: HX-350 cooling loop, Intake filter, Booster pump, Heat exchanger, Return valve. [1] Figure 1. [1] Diagram of the cooling loop. [1]",
+   "problems": [],
+   "duration_ms": 351
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Not in the documents",
+   "question": "What is the boiling point of copper?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 194
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Not in the documents",
+   "question": "How many employees does Verden Bank have?",
+   "answer": "The bank identifies every person who owns 50 percent or more of a corporate customer. [1] The bank identifies every person who owns 25 percent or more of a corporate customer. [2]",
+   "problems": [
+    "it answered without evidence"
+   ],
+   "duration_ms": 149
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Not in the documents",
+   "question": "What is the email address of Priya Raman?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 247
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Not in the documents",
+   "question": "What does error E-99 mean?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 199
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Not in the documents",
+   "question": "How much does the HX-200 weigh?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 328
+  },
+  {
+   "architecture": "advanced",
+   "kind": "Not in the documents",
+   "question": "When was Nordwind Components founded?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 267
+  },
+  {
+   "architecture": "modular",
+   "kind": "Plain fact",
+   "question": "How many days per week can staff work from home?",
+   "answer": "Staff may work from home up to three days per week. [1]",
+   "problems": [],
+   "duration_ms": 151
+  },
+  {
+   "architecture": "modular",
+   "kind": "Plain fact",
+   "question": "How long are security logs kept?",
+   "answer": "Security logs are kept for 400 days. [1]",
+   "problems": [],
+   "duration_ms": 117
+  },
+  {
+   "architecture": "modular",
+   "kind": "Plain fact",
+   "question": "How many items does a list endpoint return per page?",
+   "answer": "List endpoints return 50 items per page. [1]",
+   "problems": [],
+   "duration_ms": 162
+  },
+  {
+   "architecture": "modular",
+   "kind": "Plain fact",
+   "question": "How much did free cash flow reach in the investor report?",
+   "answer": "Free cash flow reached 83 million dollars. [1]",
+   "problems": [],
+   "duration_ms": 198
+  },
+  {
+   "architecture": "modular",
+   "kind": "Plain fact",
+   "question": "How many pumps took part in the predictive maintenance trial?",
+   "answer": "The trial followed 64 pumps at nine customer sites for nine months. [1] Maintenance visits fell from 6.1 to 4.4 per pump. [2]",
+   "problems": [],
+   "duration_ms": 99
+  },
+  {
+   "architecture": "modular",
+   "kind": "Plain fact",
+   "question": "What bolt torque does the HX-200 need during installation?",
+   "answer": "Tighten the four housing bolts to 12 newton metres in a cross pattern. [1]",
+   "problems": [],
+   "duration_ms": 108
+  },
+  {
+   "architecture": "modular",
+   "kind": "Different wording",
+   "question": "Is there money for taking a training course?",
+   "answer": "Every employee has a learning budget of 1,200 dollars per year for courses, books and conferences. [1]",
+   "problems": [],
+   "duration_ms": 77
+  },
+  {
+   "architecture": "modular",
+   "kind": "Different wording",
+   "question": "Where does the firm settle legal fights with Meridian?",
+   "answer": "Disputes are resolved by arbitration in London. [1]",
+   "problems": [],
+   "duration_ms": 86
+  },
+  {
+   "architecture": "modular",
+   "kind": "Different wording",
+   "question": "Does the polymer layer survive hot water?",
+   "answer": "The polymer coating softens above 140 degrees and is not suitable for hot water pumps. [1]",
+   "problems": [],
+   "duration_ms": 68
+  },
+  {
+   "architecture": "modular",
+   "kind": "Different wording",
+   "question": "What should I send along when something breaks under guarantee?",
+   "answer": "Open a warranty claim in the customer portal and attach a photo of the serial number plate. [1]",
+   "problems": [],
+   "duration_ms": 138
+  },
+  {
+   "architecture": "modular",
+   "kind": "Different wording",
+   "question": "How big can a bank transfer be today before extra checks kick in at Verden?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"10,000 euros\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 108
+  },
+  {
+   "architecture": "modular",
+   "kind": "Different wording",
+   "question": "What caused the false warnings during the sensor study?",
+   "answer": "Twelve percent of the alerts were false alarms, most of them caused by loose mounting brackets. [1]",
+   "problems": [],
+   "duration_ms": 85
+  },
+  {
+   "architecture": "modular",
+   "kind": "Exact reference",
+   "question": "What does section 14.1 say?",
+   "answer": "The agreement starts on 1 February 2024 and runs for three years. [1] It renews for one year at a time unless a party objects 60 days before the renewal date. [1]",
+   "problems": [],
+   "duration_ms": 6
+  },
+  {
+   "architecture": "modular",
+   "kind": "Exact reference",
+   "question": "What does Article 6 require?",
+   "answer": "Personal data of residents must be stored inside the Union. [1] A copy may be kept elsewhere only for disaster recovery and only in encrypted form. [1]",
+   "problems": [],
+   "duration_ms": 52
+  },
+  {
+   "architecture": "modular",
+   "kind": "Exact reference",
+   "question": "What does Article 23 say?",
+   "answer": "Infringements are punished with fines of up to 3 percent of annual worldwide turnover. [1]",
+   "problems": [],
+   "duration_ms": 61
+  },
+  {
+   "architecture": "modular",
+   "kind": "Exact reference",
+   "question": "What does error E-17 mean?",
+   "answer": "Error E-17 means that the pump is running dry. [1]",
+   "problems": [],
+   "duration_ms": 56
+  },
+  {
+   "architecture": "modular",
+   "kind": "Exact reference",
+   "question": "What was changed in CHG-4475?",
+   "answer": "CHG-4475 restored the previous connection limit. [1] It was approved by Tomas Lindqvist on 14 March 2025. [1]",
+   "problems": [],
+   "duration_ms": 23
+  },
+  {
+   "architecture": "modular",
+   "kind": "Exact reference",
+   "question": "What does clause 14.2 say?",
+   "answer": "Either party may terminate the agreement without cause by giving ninety days written notice. [1] Fees for work completed before the termination date remain payable. [1]",
+   "problems": [],
+   "duration_ms": 9
+  },
+  {
+   "architecture": "modular",
+   "kind": "Several parts",
+   "question": "Compare the late delivery penalty and the scope of the Nordwind and Castellan agreements.",
+   "answer": "For late delivery, Nordwind Components pays a penalty of 2 percent of the order value for each week of delay, up to a maximum of 10 percent. [1] Nordwind Components delivers electronic controllers and sensors to Halcyon Industries under this agreement. [2] For late delivery, Castellan Drives pays a penalty of 1 percent of the order value for each week of delay, up to a maximum of 5 percent. [3] Castellan Drives delivers electric motors to Halcyon Industries under this agreement. [4]",
+   "problems": [],
+   "duration_ms": 172
+  },
+  {
+   "architecture": "modular",
+   "kind": "Several parts",
+   "question": "How did the number of employees change between 2024 and 2025?",
+   "answer": "Halcyon Industries employed 2,310 people at the end of 2024. [1] Halcyon Industries employed 2,480 people at the end of 2025. [2]",
+   "problems": [],
+   "duration_ms": 190
+  },
+  {
+   "architecture": "modular",
+   "kind": "Several parts",
+   "question": "How fast must a security incident be reported, and what does error E-31 mean?",
+   "answer": "Suspected security incidents must be reported to the Data Protection Officer (DPO) within one hour of discovery. [1] Error E-31 means that the controller has lost its network connection. [2]",
+   "problems": [],
+   "duration_ms": 170
+  },
+  {
+   "architecture": "modular",
+   "kind": "Several parts",
+   "question": "Which account received money from ACC-1042, and who holds it?",
+   "answer": "Account ACC-1042 transferred 48,000 dollars to account ACC-3310. [1] Account ACC-1042 is held by Larkfield Trading. [2]",
+   "problems": [
+    "the answer lacks \"Omar Haddad\""
+   ],
+   "duration_ms": 136
+  },
+  {
+   "architecture": "modular",
+   "kind": "Several parts",
+   "question": "Compare the layer thickness of the ceramic and polymer coatings.",
+   "answer": "The laboratory coated 40 steel impellers with a ceramic layer of 80 micrometres and exposed them to salt spray at 35 degrees. [1] The ceramic coating cracked in thermal shock tests above 300 degrees. [2] Long-term field data is not available yet. [2] The coating kept its colour and stayed flexible. [3] The laboratory coated 40 steel impellers with an epoxy polymer layer of 120 micrometres and exposed them to salt spray at 35 degrees. [4]",
+   "problems": [],
+   "duration_ms": 160
+  },
+  {
+   "architecture": "modular",
+   "kind": "Several parts",
+   "question": "What is the restocking fee, and how long does a pump take to ship?",
+   "answer": "A restocking fee of 10 percent applies to opened packages. [1] Pumps are built to order and ship in four to six weeks. [2]",
+   "problems": [],
+   "duration_ms": 304
+  },
+  {
+   "architecture": "modular",
+   "kind": "Relationships",
+   "question": "Which products contain parts made by Brightwater Castings?",
+   "answer": "Brightwater Castings manufactures the BC-12 housing. [1]",
+   "problems": [
+    "the answer lacks \"HX-200\""
+   ],
+   "duration_ms": 87
+  },
+  {
+   "architecture": "modular",
+   "kind": "Relationships",
+   "question": "Who does Daniel Osei report to?",
+   "answer": "Daniel Osei reports to Ingrid Solheim. [1]",
+   "problems": [],
+   "duration_ms": 15
+  },
+  {
+   "architecture": "modular",
+   "kind": "Relationships",
+   "question": "Which companies does Acme Holdings control?",
+   "answer": "Company linked to Acme Holdings: Borealis Shipping, Corvid Metals. [1] Acme Holdings owns Borealis Shipping (62 percent). Borealis Shipping owns Corvid Metals (100 percent). Corvid Metals registered at 3 Foundry Lane. [2]",
+   "problems": [],
+   "duration_ms": 32
+  },
+  {
+   "architecture": "modular",
+   "kind": "Relationships",
+   "question": "How are Larkfield Trading and Pinecrest Consulting connected?",
+   "answer": "ACC-7731 held by Pinecrest Consulting. ACC-3310 transferred to ACC-7731 (47,500 dollars). ACC-1042 transferred to ACC-3310 (48,000 dollars). ACC-1042 held by Larkfield Trading. [1] Pinecrest Consulting registered at 14 Quay Street. Larkfield Trading registered at 14 Quay Street. [2]",
+   "problems": [],
+   "duration_ms": 46
+  },
+  {
+   "architecture": "modular",
+   "kind": "Relationships",
+   "question": "Which systems does Daniel Osei look after?",
+   "answer": "System linked to Daniel Osei: Vibration Monitor. [1]",
+   "problems": [],
+   "duration_ms": 36
+  },
+  {
+   "architecture": "modular",
+   "kind": "Relationships",
+   "question": "Which systems depend on the Payment Gateway?",
+   "answer": "Payment Gateway depends on Ledger Service. [1] Customer Portal depends on Payment Gateway. [2]",
+   "problems": [],
+   "duration_ms": 25
+  },
+  {
+   "architecture": "modular",
+   "kind": "Counts and totals",
+   "question": "How many late deliveries did Castellan Drives have in 2024?",
+   "answer": "Supplier: Castellan Drives, late deliveries: 5; supplier: Nordwind Components, late deliveries: 2; supplier: Brightwater Castings, late deliveries: 1. [1]",
+   "problems": [],
+   "duration_ms": 58
+  },
+  {
+   "architecture": "modular",
+   "kind": "Counts and totals",
+   "question": "What was the total revenue in Q1 2024?",
+   "answer": "Year: 2024, revenue million usd: 149. [1]",
+   "problems": [],
+   "duration_ms": 71
+  },
+  {
+   "architecture": "modular",
+   "kind": "Counts and totals",
+   "question": "How much did we spend with Castellan Drives in 2025?",
+   "answer": "Supplier: Castellan Drives, total spend usd: 902000; supplier: Nordwind Components, total spend usd: 315900; supplier: Brightwater Castings, total spend usd: 225000; supplier: Orlo Seals, total spend usd: 54750. [1]",
+   "problems": [],
+   "duration_ms": 58
+  },
+  {
+   "architecture": "modular",
+   "kind": "Counts and totals",
+   "question": "How many support tickets were about controller faults?",
+   "answer": "Category: Late delivery, support tickets: 14; category: Leaking seal, support tickets: 9; category: Controller fault, support tickets: 6; category: Invoice question, support tickets: 4. [1]",
+   "problems": [],
+   "duration_ms": 58
+  },
+  {
+   "architecture": "modular",
+   "kind": "Counts and totals",
+   "question": "How much revenue did the pumps segment make in 2024?",
+   "answer": "Segment: Pumps, revenue million usd: 504; segment: Services, revenue million usd: 136. [1]",
+   "problems": [],
+   "duration_ms": 57
+  },
+  {
+   "architecture": "modular",
+   "kind": "Counts and totals",
+   "question": "Which supplier do we spend the most with?",
+   "answer": "Supplier: Castellan Drives, total spend usd: 1738000; supplier: Nordwind Components, total spend usd: 600600; supplier: Brightwater Castings, total spend usd: 460000; supplier: Orlo Seals, total spend usd: 124500. [1]",
+   "problems": [],
+   "duration_ms": 112
+  },
+  {
+   "architecture": "modular",
+   "kind": "Charts, scans, recordings",
+   "question": "How high was revenue in Q4 according to the bar chart?",
+   "answer": "Values shown in the chart: Q1: 173; Q2: 183; Q3: 193; Q4: 201. [1]",
+   "problems": [],
+   "duration_ms": 59
+  },
+  {
+   "architecture": "modular",
+   "kind": "Charts, scans, recordings",
+   "question": "How accurate was the pressure sensor in the results table?",
+   "answer": "Method: Pressure sensor; Accuracy: 88.4 percent; Median detection time: 19 minutes. [1]",
+   "problems": [],
+   "duration_ms": 124
+  },
+  {
+   "architecture": "modular",
+   "kind": "Charts, scans, recordings",
+   "question": "Which tool does the torque table list for the sensor mount?",
+   "answer": "Fastener: Sensor mount; Torque: 4 newton metres; Tool: Hex key 4. [1]",
+   "problems": [],
+   "duration_ms": 116
+  },
+  {
+   "architecture": "modular",
+   "kind": "Charts, scans, recordings",
+   "question": "Where are the goods from the scanned delivery note stored?",
+   "answer": "Stored in: Warehouse 4, row C. [1]",
+   "problems": [],
+   "duration_ms": 105
+  },
+  {
+   "architecture": "modular",
+   "kind": "Charts, scans, recordings",
+   "question": "What did revenue rise to according to the earnings call?",
+   "answer": "Revenue rose to $193 million. [1]",
+   "problems": [],
+   "duration_ms": 107
+  },
+  {
+   "architecture": "modular",
+   "kind": "Charts, scans, recordings",
+   "question": "Which component comes first in the cooling loop diagram?",
+   "answer": "Labels from left to right and top to bottom: HX-350 cooling loop, Intake filter, Booster pump, Heat exchanger, Return valve. [1] Figure 1. [1] Diagram of the cooling loop. [1]",
+   "problems": [],
+   "duration_ms": 119
+  },
+  {
+   "architecture": "modular",
+   "kind": "Not in the documents",
+   "question": "What is the boiling point of copper?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 48
+  },
+  {
+   "architecture": "modular",
+   "kind": "Not in the documents",
+   "question": "How many employees does Verden Bank have?",
+   "answer": "The bank identifies every person who owns 50 percent or more of a corporate customer. [1] The bank identifies every person who owns 25 percent or more of a corporate customer. [2]",
+   "problems": [
+    "it answered without evidence"
+   ],
+   "duration_ms": 119
+  },
+  {
+   "architecture": "modular",
+   "kind": "Not in the documents",
+   "question": "What is the email address of Priya Raman?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 49
+  },
+  {
+   "architecture": "modular",
+   "kind": "Not in the documents",
+   "question": "What does error E-99 mean?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 41
+  },
+  {
+   "architecture": "modular",
+   "kind": "Not in the documents",
+   "question": "How much does the HX-200 weigh?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 118
+  },
+  {
+   "architecture": "modular",
+   "kind": "Not in the documents",
+   "question": "When was Nordwind Components founded?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 50
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Plain fact",
+   "question": "How many days per week can staff work from home?",
+   "answer": "Staff may work from home up to three days per week. [1]",
+   "problems": [],
+   "duration_ms": 156
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Plain fact",
+   "question": "How long are security logs kept?",
+   "answer": "Security logs are kept for 400 days. [1]",
+   "problems": [],
+   "duration_ms": 113
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Plain fact",
+   "question": "How many items does a list endpoint return per page?",
+   "answer": "List endpoints return 50 items per page. [1]",
+   "problems": [],
+   "duration_ms": 170
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Plain fact",
+   "question": "How much did free cash flow reach in the investor report?",
+   "answer": "Free cash flow reached 83 million dollars. [1]",
+   "problems": [],
+   "duration_ms": 207
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Plain fact",
+   "question": "How many pumps took part in the predictive maintenance trial?",
+   "answer": "The trial followed 64 pumps at nine customer sites for nine months. [1] Maintenance visits fell from 6.1 to 4.4 per pump. [2]",
+   "problems": [],
+   "duration_ms": 107
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Plain fact",
+   "question": "What bolt torque does the HX-200 need during installation?",
+   "answer": "Tighten the four housing bolts to 12 newton metres in a cross pattern. [1]",
+   "problems": [],
+   "duration_ms": 172
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Different wording",
+   "question": "Is there money for taking a training course?",
+   "answer": "Every employee has a learning budget of 1,200 dollars per year for courses, books and conferences. [1]",
+   "problems": [],
+   "duration_ms": 147
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Different wording",
+   "question": "Where does the firm settle legal fights with Meridian?",
+   "answer": "Disputes are resolved by arbitration in London. [1]",
+   "problems": [],
+   "duration_ms": 88
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Different wording",
+   "question": "Does the polymer layer survive hot water?",
+   "answer": "The polymer coating softens above 140 degrees and is not suitable for hot water pumps. [1]",
+   "problems": [],
+   "duration_ms": 83
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Different wording",
+   "question": "What should I send along when something breaks under guarantee?",
+   "answer": "Open a warranty claim in the customer portal and attach a photo of the serial number plate. [1]",
+   "problems": [],
+   "duration_ms": 164
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Different wording",
+   "question": "How big can a bank transfer be today before extra checks kick in at Verden?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"10,000 euros\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 170
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Different wording",
+   "question": "What caused the false warnings during the sensor study?",
+   "answer": "Twelve percent of the alerts were false alarms, most of them caused by loose mounting brackets. [1]",
+   "problems": [],
+   "duration_ms": 87
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Exact reference",
+   "question": "What does section 14.1 say?",
+   "answer": "The agreement starts on 1 February 2024 and runs for three years. [1] It renews for one year at a time unless a party objects 60 days before the renewal date. [1]",
+   "problems": [],
+   "duration_ms": 2
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Exact reference",
+   "question": "What does Article 6 require?",
+   "answer": "Personal data of residents must be stored inside the Union. [1] A copy may be kept elsewhere only for disaster recovery and only in encrypted form. [1]",
+   "problems": [],
+   "duration_ms": 57
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Exact reference",
+   "question": "What does Article 23 say?",
+   "answer": "Infringements are punished with fines of up to 3 percent of annual worldwide turnover. [1]",
+   "problems": [],
+   "duration_ms": 50
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Exact reference",
+   "question": "What does error E-17 mean?",
+   "answer": "Error E-17 means that the pump is running dry. [1]",
+   "problems": [],
+   "duration_ms": 60
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Exact reference",
+   "question": "What was changed in CHG-4475?",
+   "answer": "CHG-4475 restored the previous connection limit. [1] It was approved by Tomas Lindqvist on 14 March 2025. [1]",
+   "problems": [],
+   "duration_ms": 22
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Exact reference",
+   "question": "What does clause 14.2 say?",
+   "answer": "Either party may terminate the agreement without cause by giving ninety days written notice. [1] Fees for work completed before the termination date remain payable. [1]",
+   "problems": [],
+   "duration_ms": 2
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Several parts",
+   "question": "Compare the late delivery penalty and the scope of the Nordwind and Castellan agreements.",
+   "answer": "For late delivery, Nordwind Components pays a penalty of 2 percent of the order value for each week of delay, up to a maximum of 10 percent. [1] Nordwind Components delivers electronic controllers and sensors to Halcyon Industries under this agreement. [2] For late delivery, Castellan Drives pays a penalty of 1 percent of the order value for each week of delay, up to a maximum of 5 percent. [3] Castellan Drives delivers electric motors to Halcyon Industries under this agreement. [4]",
+   "problems": [],
+   "duration_ms": 213
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Several parts",
+   "question": "How did the number of employees change between 2024 and 2025?",
+   "answer": "Halcyon Industries employed 2,310 people at the end of 2024. [1] Halcyon Industries employed 2,480 people at the end of 2025. [2]",
+   "problems": [],
+   "duration_ms": 221
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Several parts",
+   "question": "How fast must a security incident be reported, and what does error E-31 mean?",
+   "answer": "Suspected security incidents must be reported to the Data Protection Officer (DPO) within one hour of discovery. [1] Error E-31 means that the controller has lost its network connection. [2]",
+   "problems": [],
+   "duration_ms": 211
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Several parts",
+   "question": "Which account received money from ACC-1042, and who holds it?",
+   "answer": "Account ACC-1042 transferred 48,000 dollars to account ACC-3310. [1] Account ACC-1042 is held by Larkfield Trading. [2]",
+   "problems": [
+    "the answer lacks \"Omar Haddad\""
+   ],
+   "duration_ms": 165
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Several parts",
+   "question": "Compare the layer thickness of the ceramic and polymer coatings.",
+   "answer": "The laboratory coated 40 steel impellers with a ceramic layer of 80 micrometres and exposed them to salt spray at 35 degrees. [1] The ceramic coating cracked in thermal shock tests above 300 degrees. [2] Long-term field data is not available yet. [2] The coating kept its colour and stayed flexible. [3] The laboratory coated 40 steel impellers with an epoxy polymer layer of 120 micrometres and exposed them to salt spray at 35 degrees. [4]",
+   "problems": [],
+   "duration_ms": 174
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Several parts",
+   "question": "What is the restocking fee, and how long does a pump take to ship?",
+   "answer": "A restocking fee of 10 percent applies to opened packages. [1] Pumps are built to order and ship in four to six weeks. [2]",
+   "problems": [],
+   "duration_ms": 226
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Relationships",
+   "question": "Which products contain parts made by Brightwater Castings?",
+   "answer": "Brightwater Castings manufactures the BC-12 housing. [1]",
+   "problems": [
+    "the answer lacks \"HX-200\""
+   ],
+   "duration_ms": 89
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Relationships",
+   "question": "Who does Daniel Osei report to?",
+   "answer": "Daniel Osei reports to Ingrid Solheim. [1]",
+   "problems": [],
+   "duration_ms": 14
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Relationships",
+   "question": "Which companies does Acme Holdings control?",
+   "answer": "Company linked to Acme Holdings: Borealis Shipping, Corvid Metals. [1] Acme Holdings owns Borealis Shipping (62 percent). Borealis Shipping owns Corvid Metals (100 percent). Corvid Metals registered at 3 Foundry Lane. [2]",
+   "problems": [],
+   "duration_ms": 23
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Relationships",
+   "question": "How are Larkfield Trading and Pinecrest Consulting connected?",
+   "answer": "ACC-7731 held by Pinecrest Consulting. ACC-3310 transferred to ACC-7731 (47,500 dollars). ACC-1042 transferred to ACC-3310 (48,000 dollars). ACC-1042 held by Larkfield Trading. [1] Pinecrest Consulting registered at 14 Quay Street. Larkfield Trading registered at 14 Quay Street. [2] Viktor Dahl owns Pinecrest Consulting (100 percent). Viktor Dahl director of Larkfield Trading. [3]",
+   "problems": [],
+   "duration_ms": 47
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Relationships",
+   "question": "Which systems does Daniel Osei look after?",
+   "answer": "System linked to Daniel Osei: Vibration Monitor. [1]",
+   "problems": [],
+   "duration_ms": 36
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Relationships",
+   "question": "Which systems depend on the Payment Gateway?",
+   "answer": "System linked to Payment Gateway: Ledger Service, Customer Portal. [1] Payment Gateway depends on Ledger Service. [2] Customer Portal depends on Payment Gateway. [3]",
+   "problems": [],
+   "duration_ms": 20
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Counts and totals",
+   "question": "How many late deliveries did Castellan Drives have in 2024?",
+   "answer": "Supplier: Castellan Drives, late deliveries: 5; supplier: Nordwind Components, late deliveries: 2; supplier: Brightwater Castings, late deliveries: 1. [1]",
+   "problems": [],
+   "duration_ms": 58
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Counts and totals",
+   "question": "What was the total revenue in Q1 2024?",
+   "answer": "Year: 2024, revenue million usd: 149. [1]",
+   "problems": [],
+   "duration_ms": 76
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Counts and totals",
+   "question": "How much did we spend with Castellan Drives in 2025?",
+   "answer": "Supplier: Castellan Drives, total spend usd: 902000; supplier: Nordwind Components, total spend usd: 315900; supplier: Brightwater Castings, total spend usd: 225000; supplier: Orlo Seals, total spend usd: 54750. [1]",
+   "problems": [],
+   "duration_ms": 56
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Counts and totals",
+   "question": "How many support tickets were about controller faults?",
+   "answer": "Category: Late delivery, support tickets: 14; category: Leaking seal, support tickets: 9; category: Controller fault, support tickets: 6; category: Invoice question, support tickets: 4. [1]",
+   "problems": [],
+   "duration_ms": 57
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Counts and totals",
+   "question": "How much revenue did the pumps segment make in 2024?",
+   "answer": "Segment: Pumps, revenue million usd: 504; segment: Services, revenue million usd: 136. [1]",
+   "problems": [],
+   "duration_ms": 56
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Counts and totals",
+   "question": "Which supplier do we spend the most with?",
+   "answer": "Supplier: Castellan Drives, total spend usd: 1738000; supplier: Nordwind Components, total spend usd: 600600; supplier: Brightwater Castings, total spend usd: 460000; supplier: Orlo Seals, total spend usd: 124500. [1]",
+   "problems": [],
+   "duration_ms": 59
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Charts, scans, recordings",
+   "question": "How high was revenue in Q4 according to the bar chart?",
+   "answer": "Values shown in the chart: Q1: 173; Q2: 183; Q3: 193; Q4: 201. [1]",
+   "problems": [],
+   "duration_ms": 71
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Charts, scans, recordings",
+   "question": "How accurate was the pressure sensor in the results table?",
+   "answer": "Method: Pressure sensor; Accuracy: 88.4 percent; Median detection time: 19 minutes. [1]",
+   "problems": [],
+   "duration_ms": 132
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Charts, scans, recordings",
+   "question": "Which tool does the torque table list for the sensor mount?",
+   "answer": "Fastener: Sensor mount; Torque: 4 newton metres; Tool: Hex key 4. [1]",
+   "problems": [],
+   "duration_ms": 127
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Charts, scans, recordings",
+   "question": "Where are the goods from the scanned delivery note stored?",
+   "answer": "Stored in: Warehouse 4, row C. [1]",
+   "problems": [],
+   "duration_ms": 110
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Charts, scans, recordings",
+   "question": "What did revenue rise to according to the earnings call?",
+   "answer": "Revenue rose to $193 million. [1]",
+   "problems": [],
+   "duration_ms": 117
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Charts, scans, recordings",
+   "question": "Which component comes first in the cooling loop diagram?",
+   "answer": "Labels from left to right and top to bottom: HX-350 cooling loop, Intake filter, Booster pump, Heat exchanger, Return valve. [1] Figure 1. [1] Diagram of the cooling loop. [1]",
+   "problems": [],
+   "duration_ms": 110
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Not in the documents",
+   "question": "What is the boiling point of copper?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 58
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Not in the documents",
+   "question": "How many employees does Verden Bank have?",
+   "answer": "The bank identifies every person who owns 50 percent or more of a corporate customer. [1] The bank identifies every person who owns 25 percent or more of a corporate customer. [2]",
+   "problems": [
+    "it answered without evidence"
+   ],
+   "duration_ms": 114
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Not in the documents",
+   "question": "What is the email address of Priya Raman?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 57
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Not in the documents",
+   "question": "What does error E-99 mean?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 46
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Not in the documents",
+   "question": "How much does the HX-200 weigh?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 156
+  },
+  {
+   "architecture": "agentic",
+   "kind": "Not in the documents",
+   "question": "When was Nordwind Components founded?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 78
+  },
+  {
+   "architecture": "graph",
+   "kind": "Plain fact",
+   "question": "How many days per week can staff work from home?",
+   "answer": "Staff may work from home up to three days per week. [1]",
+   "problems": [],
+   "duration_ms": 113
+  },
+  {
+   "architecture": "graph",
+   "kind": "Plain fact",
+   "question": "How long are security logs kept?",
+   "answer": "Security logs are kept for 400 days. [1]",
+   "problems": [],
+   "duration_ms": 109
+  },
+  {
+   "architecture": "graph",
+   "kind": "Plain fact",
+   "question": "How many items does a list endpoint return per page?",
+   "answer": "List endpoints return 50 items per page. [1]",
+   "problems": [],
+   "duration_ms": 101
+  },
+  {
+   "architecture": "graph",
+   "kind": "Plain fact",
+   "question": "How much did free cash flow reach in the investor report?",
+   "answer": "Free cash flow reached 83 million dollars. [1]",
+   "problems": [],
+   "duration_ms": 166
+  },
+  {
+   "architecture": "graph",
+   "kind": "Plain fact",
+   "question": "How many pumps took part in the predictive maintenance trial?",
+   "answer": "The trial followed 64 pumps at nine customer sites for nine months. [1] Maintenance visits fell from 6.1 to 4.4 per pump. [2]",
+   "problems": [],
+   "duration_ms": 67
+  },
+  {
+   "architecture": "graph",
+   "kind": "Plain fact",
+   "question": "What bolt torque does the HX-200 need during installation?",
+   "answer": "BC-12 used in HX-200. Brightwater Castings manufactures BC-12. Tarn Steelworks supplies Brightwater Castings (steel plate). [1] MC-7 used in HX-200. Nordwind Components manufactures MC-7. Kestrel Mining supplies Nordwind Components (cobalt). [2]",
+   "problems": [
+    "the answer lacks \"12 newton metres\""
+   ],
+   "duration_ms": 247
+  },
+  {
+   "architecture": "graph",
+   "kind": "Different wording",
+   "question": "Is there money for taking a training course?",
+   "answer": "Every employee has a learning budget of 1,200 dollars per year for courses, books and conferences. [1]",
+   "problems": [],
+   "duration_ms": 69
+  },
+  {
+   "architecture": "graph",
+   "kind": "Different wording",
+   "question": "Where does the firm settle legal fights with Meridian?",
+   "answer": "Disputes are resolved by arbitration in London. [1]",
+   "problems": [],
+   "duration_ms": 72
+  },
+  {
+   "architecture": "graph",
+   "kind": "Different wording",
+   "question": "Does the polymer layer survive hot water?",
+   "answer": "The polymer coating softens above 140 degrees and is not suitable for hot water pumps. [1]",
+   "problems": [],
+   "duration_ms": 79
+  },
+  {
+   "architecture": "graph",
+   "kind": "Different wording",
+   "question": "What should I send along when something breaks under guarantee?",
+   "answer": "Open a warranty claim in the customer portal and attach a photo of the serial number plate. [1]",
+   "problems": [],
+   "duration_ms": 147
+  },
+  {
+   "architecture": "graph",
+   "kind": "Different wording",
+   "question": "How big can a bank transfer be today before extra checks kick in at Verden?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"10,000 euros\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 123
+  },
+  {
+   "architecture": "graph",
+   "kind": "Different wording",
+   "question": "What caused the false warnings during the sensor study?",
+   "answer": "Twelve percent of the alerts were false alarms, most of them caused by loose mounting brackets. [1]",
+   "problems": [],
+   "duration_ms": 91
+  },
+  {
+   "architecture": "graph",
+   "kind": "Exact reference",
+   "question": "What does section 14.1 say?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"three years\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 7
+  },
+  {
+   "architecture": "graph",
+   "kind": "Exact reference",
+   "question": "What does Article 6 require?",
+   "answer": "Personal data of residents must be stored inside the Union. [1] A copy may be kept elsewhere only for disaster recovery and only in encrypted form. [1]",
+   "problems": [],
+   "duration_ms": 64
+  },
+  {
+   "architecture": "graph",
+   "kind": "Exact reference",
+   "question": "What does Article 23 say?",
+   "answer": "Infringements are punished with fines of up to 3 percent of annual worldwide turnover. [1]",
+   "problems": [],
+   "duration_ms": 49
+  },
+  {
+   "architecture": "graph",
+   "kind": "Exact reference",
+   "question": "What does error E-17 mean?",
+   "answer": "Error E-17 means that the pump is running dry. [1]",
+   "problems": [],
+   "duration_ms": 22
+  },
+  {
+   "architecture": "graph",
+   "kind": "Exact reference",
+   "question": "What was changed in CHG-4475?",
+   "answer": "CHG-4475 restored the previous connection limit. [1] It was approved by Tomas Lindqvist on 14 March 2025. [1]",
+   "problems": [],
+   "duration_ms": 27
+  },
+  {
+   "architecture": "graph",
+   "kind": "Exact reference",
+   "question": "What does clause 14.2 say?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"ninety days\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 10
+  },
+  {
+   "architecture": "graph",
+   "kind": "Several parts",
+   "question": "Compare the late delivery penalty and the scope of the Nordwind and Castellan agreements.",
+   "answer": "Castellan Drives manufactures D-90. D-90 used in HX-350. TS-4 used in HX-350. Nordwind Components manufactures TS-4. [1] Castellan Drives manufactures D-90. D-90 used in HX-350. MC-7 used in HX-350. Nordwind Components manufactures MC-7. [2] Not found in the knowledge base: late delivery penalty Nordwind agreement; late delivery penalty Castellan agreement.",
+   "problems": [
+    "the answer lacks \"2 percent\"",
+    "the answer lacks \"1 percent\"",
+    "the answer lacks \"controllers and sensors\"",
+    "the answer lacks \"electric motors\""
+   ],
+   "duration_ms": 336
+  },
+  {
+   "architecture": "graph",
+   "kind": "Several parts",
+   "question": "How did the number of employees change between 2024 and 2025?",
+   "answer": "Halcyon Industries employed 2,310 people at the end of 2024. [1] Halcyon Industries employed 2,480 people at the end of 2025. [2]",
+   "problems": [],
+   "duration_ms": 41
+  },
+  {
+   "architecture": "graph",
+   "kind": "Several parts",
+   "question": "How fast must a security incident be reported, and what does error E-31 mean?",
+   "answer": "Suspected security incidents must be reported to the Data Protection Officer (DPO) within one hour of discovery. [1] Error E-31 means that the controller has lost its network connection. [2]",
+   "problems": [],
+   "duration_ms": 87
+  },
+  {
+   "architecture": "graph",
+   "kind": "Several parts",
+   "question": "Which account received money from ACC-1042, and who holds it?",
+   "answer": "Account linked to ACC-1042: ACC-3310, ACC-7731. [1] Account ACC-1042 transferred 48,000 dollars to account ACC-3310. [2] Account ACC-1042 is held by Larkfield Trading. [3] ACC-1042 held by Larkfield Trading. Larkfield Trading registered at 14 Quay Street. [4] ACC-1042 transferred to ACC-3310 (48,000 dollars). ACC-3310 held by Omar Haddad. [5]",
+   "problems": [],
+   "duration_ms": 325
+  },
+  {
+   "architecture": "graph",
+   "kind": "Several parts",
+   "question": "Compare the layer thickness of the ceramic and polymer coatings.",
+   "answer": "The laboratory coated 40 steel impellers with a ceramic layer of 80 micrometres and exposed them to salt spray at 35 degrees. [1] The ceramic coating cracked in thermal shock tests above 300 degrees. [2] Long-term field data is not available yet. [2] The cost per square metre of the polymer coating is 19 dollars, including surface preparation. [3]",
+   "problems": [
+    "the answer lacks \"120 micrometres\""
+   ],
+   "duration_ms": 88
+  },
+  {
+   "architecture": "graph",
+   "kind": "Several parts",
+   "question": "What is the restocking fee, and how long does a pump take to ship?",
+   "answer": "A restocking fee of 10 percent applies to opened packages. [1] Pumps are built to order and ship in four to six weeks. [2]",
+   "problems": [],
+   "duration_ms": 129
+  },
+  {
+   "architecture": "graph",
+   "kind": "Relationships",
+   "question": "Which products contain parts made by Brightwater Castings?",
+   "answer": "Product linked to Brightwater Castings: HX-200. [1] Brightwater Castings manufactures the BC-12 housing. [2] Brightwater Castings manufactures BC-12. BC-12 used in HX-200. [3]",
+   "problems": [],
+   "duration_ms": 79
+  },
+  {
+   "architecture": "graph",
+   "kind": "Relationships",
+   "question": "Who does Daniel Osei report to?",
+   "answer": "Daniel Osei reports to Ingrid Solheim. [1]",
+   "problems": [],
+   "duration_ms": 19
+  },
+  {
+   "architecture": "graph",
+   "kind": "Relationships",
+   "question": "Which companies does Acme Holdings control?",
+   "answer": "Company linked to Acme Holdings: Borealis Shipping, Corvid Metals. [1] Acme Holdings owns Borealis Shipping (62 percent). Borealis Shipping owns Corvid Metals (100 percent). Corvid Metals registered at 3 Foundry Lane. [2]",
+   "problems": [],
+   "duration_ms": 50
+  },
+  {
+   "architecture": "graph",
+   "kind": "Relationships",
+   "question": "How are Larkfield Trading and Pinecrest Consulting connected?",
+   "answer": "ACC-7731 held by Pinecrest Consulting. ACC-3310 transferred to ACC-7731 (47,500 dollars). ACC-1042 transferred to ACC-3310 (48,000 dollars). ACC-1042 held by Larkfield Trading. [1] Pinecrest Consulting registered at 14 Quay Street. Larkfield Trading registered at 14 Quay Street. [2] Viktor Dahl owns Pinecrest Consulting (100 percent). Viktor Dahl director of Larkfield Trading. [3]",
+   "problems": [],
+   "duration_ms": 148
+  },
+  {
+   "architecture": "graph",
+   "kind": "Relationships",
+   "question": "Which systems does Daniel Osei look after?",
+   "answer": "System linked to Daniel Osei: Vibration Monitor. [1]",
+   "problems": [],
+   "duration_ms": 80
+  },
+  {
+   "architecture": "graph",
+   "kind": "Relationships",
+   "question": "Which systems depend on the Payment Gateway?",
+   "answer": "System linked to Payment Gateway: Ledger Service, Customer Portal. [1] Payment Gateway depends on Ledger Service. [2] Customer Portal depends on Payment Gateway. [3]",
+   "problems": [],
+   "duration_ms": 31
+  },
+  {
+   "architecture": "graph",
+   "kind": "Counts and totals",
+   "question": "How many late deliveries did Castellan Drives have in 2024?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"Castellan Drives, late deliveries: 5|5 late|five late\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 55
+  },
+  {
+   "architecture": "graph",
+   "kind": "Counts and totals",
+   "question": "What was the total revenue in Q1 2024?",
+   "answer": "Values shown in the chart: Q1: 173; Q2: 183; Q3: 193; Q4: 201. [1] Revenue reached 640 million dollars in 2024. [2]",
+   "problems": [
+    "the answer lacks \"149\""
+   ],
+   "duration_ms": 68
+  },
+  {
+   "architecture": "graph",
+   "kind": "Counts and totals",
+   "question": "How much did we spend with Castellan Drives in 2025?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"902000|902,000\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 46
+  },
+  {
+   "architecture": "graph",
+   "kind": "Counts and totals",
+   "question": "How many support tickets were about controller faults?",
+   "answer": "Account ACC-7731 logged in from device DEV-12. [1]",
+   "problems": [
+    "the answer lacks \"Controller fault, support tickets: 6|6 |six\""
+   ],
+   "duration_ms": 89
+  },
+  {
+   "architecture": "graph",
+   "kind": "Counts and totals",
+   "question": "How much revenue did the pumps segment make in 2024?",
+   "answer": "Pumps contributed 504 million dollars and services contributed 136 million dollars. [1]",
+   "problems": [],
+   "duration_ms": 28
+  },
+  {
+   "architecture": "graph",
+   "kind": "Counts and totals",
+   "question": "Which supplier do we spend the most with?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"supplier: Castellan Drives, total spend\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 109
+  },
+  {
+   "architecture": "graph",
+   "kind": "Charts, scans, recordings",
+   "question": "How high was revenue in Q4 according to the bar chart?",
+   "answer": "Values shown in the chart: Q1: 173; Q2: 183; Q3: 193; Q4: 201. [1]",
+   "problems": [],
+   "duration_ms": 94
+  },
+  {
+   "architecture": "graph",
+   "kind": "Charts, scans, recordings",
+   "question": "How accurate was the pressure sensor in the results table?",
+   "answer": "Method: Pressure sensor; Accuracy: 88.4 percent; Median detection time: 19 minutes. [1]",
+   "problems": [],
+   "duration_ms": 127
+  },
+  {
+   "architecture": "graph",
+   "kind": "Charts, scans, recordings",
+   "question": "Which tool does the torque table list for the sensor mount?",
+   "answer": "Fastener: Sensor mount; Torque: 4 newton metres; Tool: Hex key 4. [1]",
+   "problems": [],
+   "duration_ms": 152
+  },
+  {
+   "architecture": "graph",
+   "kind": "Charts, scans, recordings",
+   "question": "Where are the goods from the scanned delivery note stored?",
+   "answer": "Stored in: Warehouse 4, row C. [1]",
+   "problems": [],
+   "duration_ms": 102
+  },
+  {
+   "architecture": "graph",
+   "kind": "Charts, scans, recordings",
+   "question": "What did revenue rise to according to the earnings call?",
+   "answer": "Revenue rose to $193 million. [1]",
+   "problems": [],
+   "duration_ms": 128
+  },
+  {
+   "architecture": "graph",
+   "kind": "Charts, scans, recordings",
+   "question": "Which component comes first in the cooling loop diagram?",
+   "answer": "Labels from left to right and top to bottom: HX-350 cooling loop, Intake filter, Booster pump, Heat exchanger, Return valve. [1] Figure 1. [1] Diagram of the cooling loop. [1]",
+   "problems": [],
+   "duration_ms": 104
+  },
+  {
+   "architecture": "graph",
+   "kind": "Not in the documents",
+   "question": "What is the boiling point of copper?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 54
+  },
+  {
+   "architecture": "graph",
+   "kind": "Not in the documents",
+   "question": "How many employees does Verden Bank have?",
+   "answer": "The bank identifies every person who owns 50 percent or more of a corporate customer. [1] The bank identifies every person who owns 25 percent or more of a corporate customer. [2]",
+   "problems": [
+    "it answered without evidence"
+   ],
+   "duration_ms": 61
+  },
+  {
+   "architecture": "graph",
+   "kind": "Not in the documents",
+   "question": "What is the email address of Priya Raman?",
+   "answer": "Priya Raman reports to Tomas Lindqvist. Tomas Lindqvist reports to Ingrid Solheim. [1] Priya Raman reports to Tomas Lindqvist. Tomas Lindqvist leads Platform Engineering. Platform Engineering responsible for Ledger Service. [2] Priya Raman reports to Tomas Lindqvist. Tomas Lindqvist leads Platform Engineering. Platform Engineering responsible for Payment Gateway. [3]",
+   "problems": [
+    "it answered without evidence"
+   ],
+   "duration_ms": 187
+  },
+  {
+   "architecture": "graph",
+   "kind": "Not in the documents",
+   "question": "What does error E-99 mean?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 6
+  },
+  {
+   "architecture": "graph",
+   "kind": "Not in the documents",
+   "question": "How much does the HX-200 weigh?",
+   "answer": "MC-7 used in HX-200. Nordwind Components manufactures MC-7. Kestrel Mining supplies Nordwind Components (cobalt). [1] BC-12 used in HX-200. Brightwater Castings manufactures BC-12. Tarn Steelworks supplies Brightwater Castings (steel plate). [2]",
+   "problems": [
+    "it answered without evidence"
+   ],
+   "duration_ms": 106
+  },
+  {
+   "architecture": "graph",
+   "kind": "Not in the documents",
+   "question": "When was Nordwind Components founded?",
+   "answer": "Component linked to Nordwind Components: MC-7, TS-4. [1] Nordwind Components manufactures MC-7. MC-7 used in HX-200. [2] Nordwind Components manufactures TS-4. TS-4 used in HX-350. [3]",
+   "problems": [
+    "it answered without evidence"
+   ],
+   "duration_ms": 142
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Plain fact",
+   "question": "How many days per week can staff work from home?",
+   "answer": "Staff may work from home up to three days per week. [1]",
+   "problems": [],
+   "duration_ms": 210
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Plain fact",
+   "question": "How long are security logs kept?",
+   "answer": "Security logs are kept for 400 days. [1]",
+   "problems": [],
+   "duration_ms": 194
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Plain fact",
+   "question": "How many items does a list endpoint return per page?",
+   "answer": "List endpoints return 50 items per page. [1]",
+   "problems": [],
+   "duration_ms": 148
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Plain fact",
+   "question": "How much did free cash flow reach in the investor report?",
+   "answer": "Free cash flow reached 83 million dollars. [1]",
+   "problems": [],
+   "duration_ms": 339
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Plain fact",
+   "question": "How many pumps took part in the predictive maintenance trial?",
+   "answer": "The trial followed 64 pumps at nine customer sites for nine months. [1] Maintenance visits fell from 6.1 to 4.4 per pump. [2]",
+   "problems": [],
+   "duration_ms": 131
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Plain fact",
+   "question": "What bolt torque does the HX-200 need during installation?",
+   "answer": "Tighten the four housing bolts to 12 newton metres in a cross pattern. [1]",
+   "problems": [],
+   "duration_ms": 207
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Different wording",
+   "question": "Is there money for taking a training course?",
+   "answer": "Every employee has a learning budget of 1,200 dollars per year for courses, books and conferences. [1]",
+   "problems": [],
+   "duration_ms": 672
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Different wording",
+   "question": "Where does the firm settle legal fights with Meridian?",
+   "answer": "Disputes are resolved by arbitration in London. [1]",
+   "problems": [],
+   "duration_ms": 521
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Different wording",
+   "question": "Does the polymer layer survive hot water?",
+   "answer": "The polymer coating softens above 140 degrees and is not suitable for hot water pumps. [1]",
+   "problems": [],
+   "duration_ms": 132
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Different wording",
+   "question": "What should I send along when something breaks under guarantee?",
+   "answer": "Open a warranty claim in the customer portal and attach a photo of the serial number plate. [1]",
+   "problems": [],
+   "duration_ms": 655
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Different wording",
+   "question": "How big can a bank transfer be today before extra checks kick in at Verden?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"10,000 euros\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 507
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Different wording",
+   "question": "What caused the false warnings during the sensor study?",
+   "answer": "Twelve percent of the alerts were false alarms, most of them caused by loose mounting brackets. [1]",
+   "problems": [],
+   "duration_ms": 168
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Exact reference",
+   "question": "What does section 14.1 say?",
+   "answer": "The agreement starts on 1 February 2024 and runs for three years. [1] It renews for one year at a time unless a party objects 60 days before the renewal date. [1]",
+   "problems": [],
+   "duration_ms": 283
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Exact reference",
+   "question": "What does Article 6 require?",
+   "answer": "Personal data of residents must be stored inside the Union. [1] A copy may be kept elsewhere only for disaster recovery and only in encrypted form. [1]",
+   "problems": [],
+   "duration_ms": 104
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Exact reference",
+   "question": "What does Article 23 say?",
+   "answer": "Infringements are punished with fines of up to 3 percent of annual worldwide turnover. [1]",
+   "problems": [],
+   "duration_ms": 316
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Exact reference",
+   "question": "What does error E-17 mean?",
+   "answer": "Error E-17 means that the pump is running dry. [1]",
+   "problems": [],
+   "duration_ms": 28
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Exact reference",
+   "question": "What was changed in CHG-4475?",
+   "answer": "CHG-4475 restored the previous connection limit. [1] It was approved by Tomas Lindqvist on 14 March 2025. [1]",
+   "problems": [],
+   "duration_ms": 36
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Exact reference",
+   "question": "What does clause 14.2 say?",
+   "answer": "Either party may terminate the agreement without cause by giving ninety days written notice. [1] Fees for work completed before the termination date remain payable. [1]",
+   "problems": [],
+   "duration_ms": 204
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Several parts",
+   "question": "Compare the late delivery penalty and the scope of the Nordwind and Castellan agreements.",
+   "answer": "For late delivery, Nordwind Components pays a penalty of 2 percent of the order value for each week of delay, up to a maximum of 10 percent. [1] Invoices are payable within 45 days of receipt. [2] For late delivery, Castellan Drives pays a penalty of 1 percent of the order value for each week of delay, up to a maximum of 5 percent. [3] Invoices are payable within 30 days of receipt. [4]",
+   "problems": [
+    "the answer lacks \"controllers and sensors\"",
+    "the answer lacks \"electric motors\""
+   ],
+   "duration_ms": 227
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Several parts",
+   "question": "How did the number of employees change between 2024 and 2025?",
+   "answer": "Halcyon Industries employed 2,310 people at the end of 2024. [1] Halcyon Industries employed 2,480 people at the end of 2025. [2]",
+   "problems": [],
+   "duration_ms": 113
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Several parts",
+   "question": "How fast must a security incident be reported, and what does error E-31 mean?",
+   "answer": "Suspected security incidents must be reported to the Data Protection Officer (DPO) within one hour of discovery. [1] Error E-31 means that the controller has lost its network connection. [2]",
+   "problems": [],
+   "duration_ms": 168
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Several parts",
+   "question": "Which account received money from ACC-1042, and who holds it?",
+   "answer": "Account ACC-1042 transferred 48,000 dollars to account ACC-3310. [1] Account ACC-1042 is held by Larkfield Trading. [2]",
+   "problems": [
+    "the answer lacks \"Omar Haddad\""
+   ],
+   "duration_ms": 255
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Several parts",
+   "question": "Compare the layer thickness of the ceramic and polymer coatings.",
+   "answer": "The laboratory coated 40 steel impellers with a ceramic layer of 80 micrometres and exposed them to salt spray at 35 degrees. [1] The ceramic coating cracked in thermal shock tests above 300 degrees. [2] Long-term field data is not available yet. [2] The cost per square metre of the polymer coating is 19 dollars, including surface preparation. [3]",
+   "problems": [
+    "the answer lacks \"120 micrometres\""
+   ],
+   "duration_ms": 252
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Several parts",
+   "question": "What is the restocking fee, and how long does a pump take to ship?",
+   "answer": "A restocking fee of 10 percent applies to opened packages. [1] Pumps are built to order and ship in four to six weeks. [2]",
+   "problems": [],
+   "duration_ms": 276
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Relationships",
+   "question": "Which products contain parts made by Brightwater Castings?",
+   "answer": "Brightwater Castings manufactures the BC-12 housing. [1]",
+   "problems": [
+    "the answer lacks \"HX-200\""
+   ],
+   "duration_ms": 148
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Relationships",
+   "question": "Who does Daniel Osei report to?",
+   "answer": "Daniel Osei reports to Ingrid Solheim. [1]",
+   "problems": [],
+   "duration_ms": 71
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Relationships",
+   "question": "Which companies does Acme Holdings control?",
+   "answer": "Elena Marsh owns 80 percent of Acme Holdings. [1] Acme Holdings owns 62 percent of Borealis Shipping. [1] Elena Marsh is a director of Acme Holdings. [2]",
+   "problems": [
+    "the answer lacks \"Corvid Metals\""
+   ],
+   "duration_ms": 75
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Relationships",
+   "question": "How are Larkfield Trading and Pinecrest Consulting connected?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"14 Quay Street|Viktor Dahl\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 79
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Relationships",
+   "question": "Which systems does Daniel Osei look after?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"Vibration Monitor\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 460
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Relationships",
+   "question": "Which systems depend on the Payment Gateway?",
+   "answer": "The Payment Gateway depends on the Ledger Service. [1] The Customer Portal depends on the Payment Gateway. [1]",
+   "problems": [],
+   "duration_ms": 109
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Counts and totals",
+   "question": "How many late deliveries did Castellan Drives have in 2024?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"Castellan Drives, late deliveries: 5|5 late|five late\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 266
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Counts and totals",
+   "question": "What was the total revenue in Q1 2024?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"149\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 248
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Counts and totals",
+   "question": "How much did we spend with Castellan Drives in 2025?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"902000|902,000\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 372
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Counts and totals",
+   "question": "How many support tickets were about controller faults?",
+   "answer": "Account ACC-7731 logged in from device DEV-12. [1]",
+   "problems": [
+    "the answer lacks \"Controller fault, support tickets: 6|6 |six\""
+   ],
+   "duration_ms": 502
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Counts and totals",
+   "question": "How much revenue did the pumps segment make in 2024?",
+   "answer": "Pumps contributed 504 million dollars and services contributed 136 million dollars. [1]",
+   "problems": [],
+   "duration_ms": 43
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Counts and totals",
+   "question": "Which supplier do we spend the most with?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"supplier: Castellan Drives, total spend\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 485
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Charts, scans, recordings",
+   "question": "How high was revenue in Q4 according to the bar chart?",
+   "answer": "Values shown in the chart: Q1: 173; Q2: 183; Q3: 193; Q4: 201. [1]",
+   "problems": [],
+   "duration_ms": 149
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Charts, scans, recordings",
+   "question": "How accurate was the pressure sensor in the results table?",
+   "answer": "Method: Pressure sensor; Accuracy: 88.4 percent; Median detection time: 19 minutes. [1]",
+   "problems": [],
+   "duration_ms": 229
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Charts, scans, recordings",
+   "question": "Which tool does the torque table list for the sensor mount?",
+   "answer": "Fastener: Sensor mount; Torque: 4 newton metres; Tool: Hex key 4. [1]",
+   "problems": [],
+   "duration_ms": 170
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Charts, scans, recordings",
+   "question": "Where are the goods from the scanned delivery note stored?",
+   "answer": "Stored in: Warehouse 4, row C. [1]",
+   "problems": [],
+   "duration_ms": 109
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Charts, scans, recordings",
+   "question": "What did revenue rise to according to the earnings call?",
+   "answer": "Revenue rose to $193 million. [1]",
+   "problems": [],
+   "duration_ms": 256
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Charts, scans, recordings",
+   "question": "Which component comes first in the cooling loop diagram?",
+   "answer": "Labels from left to right and top to bottom: HX-350 cooling loop, Intake filter, Booster pump, Heat exchanger, Return valve. [1] Figure 1. [1] Diagram of the cooling loop. [1]",
+   "problems": [],
+   "duration_ms": 191
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Not in the documents",
+   "question": "What is the boiling point of copper?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 435
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Not in the documents",
+   "question": "How many employees does Verden Bank have?",
+   "answer": "The bank identifies every person who owns 50 percent or more of a corporate customer. [1] The bank identifies every person who owns 25 percent or more of a corporate customer. [2]",
+   "problems": [
+    "it answered without evidence"
+   ],
+   "duration_ms": 138
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Not in the documents",
+   "question": "What is the email address of Priya Raman?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 252
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Not in the documents",
+   "question": "What does error E-99 mean?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 149
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Not in the documents",
+   "question": "How much does the HX-200 weigh?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 475
+  },
+  {
+   "architecture": "corrective",
+   "kind": "Not in the documents",
+   "question": "When was Nordwind Components founded?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 379
+  },
+  {
+   "architecture": "self",
+   "kind": "Plain fact",
+   "question": "How many days per week can staff work from home?",
+   "answer": "Staff may work from home up to three days per week. [1]",
+   "problems": [],
+   "duration_ms": 293
+  },
+  {
+   "architecture": "self",
+   "kind": "Plain fact",
+   "question": "How long are security logs kept?",
+   "answer": "Security logs are kept for 400 days. [1]",
+   "problems": [],
+   "duration_ms": 260
+  },
+  {
+   "architecture": "self",
+   "kind": "Plain fact",
+   "question": "How many items does a list endpoint return per page?",
+   "answer": "List endpoints return 50 items per page. [1]",
+   "problems": [],
+   "duration_ms": 184
+  },
+  {
+   "architecture": "self",
+   "kind": "Plain fact",
+   "question": "How much did free cash flow reach in the investor report?",
+   "answer": "Free cash flow reached 83 million dollars. [1]",
+   "problems": [],
+   "duration_ms": 306
+  },
+  {
+   "architecture": "self",
+   "kind": "Plain fact",
+   "question": "How many pumps took part in the predictive maintenance trial?",
+   "answer": "The trial followed 64 pumps at nine customer sites for nine months. [1] Maintenance visits fell from 6.1 to 4.4 per pump. [2]",
+   "problems": [],
+   "duration_ms": 150
+  },
+  {
+   "architecture": "self",
+   "kind": "Plain fact",
+   "question": "What bolt torque does the HX-200 need during installation?",
+   "answer": "Tighten the four housing bolts to 12 newton metres in a cross pattern. [1]",
+   "problems": [],
+   "duration_ms": 242
+  },
+  {
+   "architecture": "self",
+   "kind": "Different wording",
+   "question": "Is there money for taking a training course?",
+   "answer": "Every employee has a learning budget of 1,200 dollars per year for courses, books and conferences. [1]",
+   "problems": [],
+   "duration_ms": 180
+  },
+  {
+   "architecture": "self",
+   "kind": "Different wording",
+   "question": "Where does the firm settle legal fights with Meridian?",
+   "answer": "Disputes are resolved by arbitration in London. [1]",
+   "problems": [],
+   "duration_ms": 197
+  },
+  {
+   "architecture": "self",
+   "kind": "Different wording",
+   "question": "Does the polymer layer survive hot water?",
+   "answer": "The polymer coating softens above 140 degrees and is not suitable for hot water pumps. [1]",
+   "problems": [],
+   "duration_ms": 150
+  },
+  {
+   "architecture": "self",
+   "kind": "Different wording",
+   "question": "What should I send along when something breaks under guarantee?",
+   "answer": "Open a warranty claim in the customer portal and attach a photo of the serial number plate. [1]",
+   "problems": [],
+   "duration_ms": 298
+  },
+  {
+   "architecture": "self",
+   "kind": "Different wording",
+   "question": "How big can a bank transfer be today before extra checks kick in at Verden?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"10,000 euros\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 804
+  },
+  {
+   "architecture": "self",
+   "kind": "Different wording",
+   "question": "What caused the false warnings during the sensor study?",
+   "answer": "Twelve percent of the alerts were false alarms, most of them caused by loose mounting brackets. [1]",
+   "problems": [],
+   "duration_ms": 168
+  },
+  {
+   "architecture": "self",
+   "kind": "Exact reference",
+   "question": "What does section 14.1 say?",
+   "answer": "The agreement starts on 1 February 2024 and runs for three years. [1] It renews for one year at a time unless a party objects 60 days before the renewal date. [1]",
+   "problems": [],
+   "duration_ms": 367
+  },
+  {
+   "architecture": "self",
+   "kind": "Exact reference",
+   "question": "What does Article 6 require?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"inside the Union\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 399
+  },
+  {
+   "architecture": "self",
+   "kind": "Exact reference",
+   "question": "What does Article 23 say?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"3 percent\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 331
+  },
+  {
+   "architecture": "self",
+   "kind": "Exact reference",
+   "question": "What does error E-17 mean?",
+   "answer": "Error E-17 means that the pump is running dry. [1]",
+   "problems": [],
+   "duration_ms": 34
+  },
+  {
+   "architecture": "self",
+   "kind": "Exact reference",
+   "question": "What was changed in CHG-4475?",
+   "answer": "CHG-4475 restored the previous connection limit. [1] It was approved by Tomas Lindqvist on 14 March 2025. [1]",
+   "problems": [],
+   "duration_ms": 38
+  },
+  {
+   "architecture": "self",
+   "kind": "Exact reference",
+   "question": "What does clause 14.2 say?",
+   "answer": "Either party may terminate the agreement without cause by giving ninety days written notice. [1] Fees for work completed before the termination date remain payable. [1]",
+   "problems": [],
+   "duration_ms": 193
+  },
+  {
+   "architecture": "self",
+   "kind": "Several parts",
+   "question": "Compare the late delivery penalty and the scope of the Nordwind and Castellan agreements.",
+   "answer": "For late delivery, Nordwind Components pays a penalty of 2 percent of the order value for each week of delay, up to a maximum of 10 percent. [1] Invoices are payable within 45 days of receipt. [2] For late delivery, Castellan Drives pays a penalty of 1 percent of the order value for each week of delay, up to a maximum of 5 percent. [3] Invoices are payable within 30 days of receipt. [4]",
+   "problems": [
+    "the answer lacks \"controllers and sensors\"",
+    "the answer lacks \"electric motors\""
+   ],
+   "duration_ms": 144
+  },
+  {
+   "architecture": "self",
+   "kind": "Several parts",
+   "question": "How did the number of employees change between 2024 and 2025?",
+   "answer": "Halcyon Industries employed 2,310 people at the end of 2024. [1] Halcyon Industries employed 2,480 people at the end of 2025. [2]",
+   "problems": [],
+   "duration_ms": 106
+  },
+  {
+   "architecture": "self",
+   "kind": "Several parts",
+   "question": "How fast must a security incident be reported, and what does error E-31 mean?",
+   "answer": "Suspected security incidents must be reported to the Data Protection Officer (DPO) within one hour of discovery. [1] Error E-31 means that the controller has lost its network connection. [2]",
+   "problems": [],
+   "duration_ms": 148
+  },
+  {
+   "architecture": "self",
+   "kind": "Several parts",
+   "question": "Which account received money from ACC-1042, and who holds it?",
+   "answer": "Account ACC-1042 transferred 48,000 dollars to account ACC-3310. [1] Account ACC-1042 is held by Larkfield Trading. [2]",
+   "problems": [
+    "the answer lacks \"Omar Haddad\""
+   ],
+   "duration_ms": 295
+  },
+  {
+   "architecture": "self",
+   "kind": "Several parts",
+   "question": "Compare the layer thickness of the ceramic and polymer coatings.",
+   "answer": "The laboratory coated 40 steel impellers with a ceramic layer of 80 micrometres and exposed them to salt spray at 35 degrees. [1] The ceramic coating cracked in thermal shock tests above 300 degrees. [2] Long-term field data is not available yet. [2] The cost per square metre of the polymer coating is 19 dollars, including surface preparation. [3]",
+   "problems": [
+    "the answer lacks \"120 micrometres\""
+   ],
+   "duration_ms": 240
+  },
+  {
+   "architecture": "self",
+   "kind": "Several parts",
+   "question": "What is the restocking fee, and how long does a pump take to ship?",
+   "answer": "A restocking fee of 10 percent applies to opened packages. [1] Pumps are built to order and ship in four to six weeks. [2]",
+   "problems": [],
+   "duration_ms": 265
+  },
+  {
+   "architecture": "self",
+   "kind": "Relationships",
+   "question": "Which products contain parts made by Brightwater Castings?",
+   "answer": "Brightwater Castings manufactures the BC-12 housing. [1]",
+   "problems": [
+    "the answer lacks \"HX-200\""
+   ],
+   "duration_ms": 130
+  },
+  {
+   "architecture": "self",
+   "kind": "Relationships",
+   "question": "Who does Daniel Osei report to?",
+   "answer": "Daniel Osei reports to Ingrid Solheim. [1]",
+   "problems": [],
+   "duration_ms": 82
+  },
+  {
+   "architecture": "self",
+   "kind": "Relationships",
+   "question": "Which companies does Acme Holdings control?",
+   "answer": "Elena Marsh owns 80 percent of Acme Holdings. [1] Acme Holdings owns 62 percent of Borealis Shipping. [1] Elena Marsh is a director of Acme Holdings. [2]",
+   "problems": [
+    "the answer lacks \"Corvid Metals\""
+   ],
+   "duration_ms": 94
+  },
+  {
+   "architecture": "self",
+   "kind": "Relationships",
+   "question": "How are Larkfield Trading and Pinecrest Consulting connected?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"14 Quay Street|Viktor Dahl\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 377
+  },
+  {
+   "architecture": "self",
+   "kind": "Relationships",
+   "question": "Which systems does Daniel Osei look after?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"Vibration Monitor\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 465
+  },
+  {
+   "architecture": "self",
+   "kind": "Relationships",
+   "question": "Which systems depend on the Payment Gateway?",
+   "answer": "The Payment Gateway depends on the Ledger Service. [1] The Customer Portal depends on the Payment Gateway. [1]",
+   "problems": [],
+   "duration_ms": 118
+  },
+  {
+   "architecture": "self",
+   "kind": "Counts and totals",
+   "question": "How many late deliveries did Castellan Drives have in 2024?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"Castellan Drives, late deliveries: 5|5 late|five late\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 349
+  },
+  {
+   "architecture": "self",
+   "kind": "Counts and totals",
+   "question": "What was the total revenue in Q1 2024?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"149\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 250
+  },
+  {
+   "architecture": "self",
+   "kind": "Counts and totals",
+   "question": "How much did we spend with Castellan Drives in 2025?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"902000|902,000\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 442
+  },
+  {
+   "architecture": "self",
+   "kind": "Counts and totals",
+   "question": "How many support tickets were about controller faults?",
+   "answer": "Account ACC-7731 logged in from device DEV-12. [1]",
+   "problems": [
+    "the answer lacks \"Controller fault, support tickets: 6|6 |six\""
+   ],
+   "duration_ms": 160
+  },
+  {
+   "architecture": "self",
+   "kind": "Counts and totals",
+   "question": "How much revenue did the pumps segment make in 2024?",
+   "answer": "Pumps contributed 504 million dollars and services contributed 136 million dollars. [1]",
+   "problems": [],
+   "duration_ms": 47
+  },
+  {
+   "architecture": "self",
+   "kind": "Counts and totals",
+   "question": "Which supplier do we spend the most with?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"supplier: Castellan Drives, total spend\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 414
+  },
+  {
+   "architecture": "self",
+   "kind": "Charts, scans, recordings",
+   "question": "How high was revenue in Q4 according to the bar chart?",
+   "answer": "Values shown in the chart: Q1: 173; Q2: 183; Q3: 193; Q4: 201. [1]",
+   "problems": [],
+   "duration_ms": 173
+  },
+  {
+   "architecture": "self",
+   "kind": "Charts, scans, recordings",
+   "question": "How accurate was the pressure sensor in the results table?",
+   "answer": "Method: Pressure sensor; Accuracy: 88.4 percent; Median detection time: 19 minutes. [1]",
+   "problems": [],
+   "duration_ms": 227
+  },
+  {
+   "architecture": "self",
+   "kind": "Charts, scans, recordings",
+   "question": "Which tool does the torque table list for the sensor mount?",
+   "answer": "Fastener: Sensor mount; Torque: 4 newton metres; Tool: Hex key 4. [1]",
+   "problems": [],
+   "duration_ms": 174
+  },
+  {
+   "architecture": "self",
+   "kind": "Charts, scans, recordings",
+   "question": "Where are the goods from the scanned delivery note stored?",
+   "answer": "Stored in: Warehouse 4, row C. [1]",
+   "problems": [],
+   "duration_ms": 126
+  },
+  {
+   "architecture": "self",
+   "kind": "Charts, scans, recordings",
+   "question": "What did revenue rise to according to the earnings call?",
+   "answer": "Revenue rose to $193 million. [1]",
+   "problems": [],
+   "duration_ms": 235
+  },
+  {
+   "architecture": "self",
+   "kind": "Charts, scans, recordings",
+   "question": "Which component comes first in the cooling loop diagram?",
+   "answer": "Labels from left to right and top to bottom: HX-350 cooling loop, Intake filter, Booster pump, Heat exchanger, Return valve. [1] Figure 1. [1] Diagram of the cooling loop. [1]",
+   "problems": [],
+   "duration_ms": 201
+  },
+  {
+   "architecture": "self",
+   "kind": "Not in the documents",
+   "question": "What is the boiling point of copper?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 446
+  },
+  {
+   "architecture": "self",
+   "kind": "Not in the documents",
+   "question": "How many employees does Verden Bank have?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 489
+  },
+  {
+   "architecture": "self",
+   "kind": "Not in the documents",
+   "question": "What is the email address of Priya Raman?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 259
+  },
+  {
+   "architecture": "self",
+   "kind": "Not in the documents",
+   "question": "What does error E-99 mean?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 168
+  },
+  {
+   "architecture": "self",
+   "kind": "Not in the documents",
+   "question": "How much does the HX-200 weigh?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 543
+  },
+  {
+   "architecture": "self",
+   "kind": "Not in the documents",
+   "question": "When was Nordwind Components founded?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 389
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Plain fact",
+   "question": "How many days per week can staff work from home?",
+   "answer": "Staff may work from home up to three days per week. [1]",
+   "problems": [],
+   "duration_ms": 161
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Plain fact",
+   "question": "How long are security logs kept?",
+   "answer": "Security logs are kept for 400 days. [1]",
+   "problems": [],
+   "duration_ms": 114
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Plain fact",
+   "question": "How many items does a list endpoint return per page?",
+   "answer": "List endpoints return 50 items per page. [1]",
+   "problems": [],
+   "duration_ms": 146
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Plain fact",
+   "question": "How much did free cash flow reach in the investor report?",
+   "answer": "Free cash flow reached 83 million dollars. [1]",
+   "problems": [],
+   "duration_ms": 214
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Plain fact",
+   "question": "How many pumps took part in the predictive maintenance trial?",
+   "answer": "The trial followed 64 pumps at nine customer sites for nine months. [1] Maintenance visits fell from 6.1 to 4.4 per pump. [2]",
+   "problems": [],
+   "duration_ms": 111
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Plain fact",
+   "question": "What bolt torque does the HX-200 need during installation?",
+   "answer": "Tighten the four housing bolts to 12 newton metres in a cross pattern. [1]",
+   "problems": [],
+   "duration_ms": 131
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Different wording",
+   "question": "Is there money for taking a training course?",
+   "answer": "Every employee has a learning budget of 1,200 dollars per year for courses, books and conferences. [1]",
+   "problems": [],
+   "duration_ms": 70
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Different wording",
+   "question": "Where does the firm settle legal fights with Meridian?",
+   "answer": "Disputes are resolved by arbitration in London. [1]",
+   "problems": [],
+   "duration_ms": 75
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Different wording",
+   "question": "Does the polymer layer survive hot water?",
+   "answer": "The polymer coating softens above 140 degrees and is not suitable for hot water pumps. [1]",
+   "problems": [],
+   "duration_ms": 83
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Different wording",
+   "question": "What should I send along when something breaks under guarantee?",
+   "answer": "Open a warranty claim in the customer portal and attach a photo of the serial number plate. [1]",
+   "problems": [],
+   "duration_ms": 144
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Different wording",
+   "question": "How big can a bank transfer be today before extra checks kick in at Verden?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"10,000 euros\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 129
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Different wording",
+   "question": "What caused the false warnings during the sensor study?",
+   "answer": "Twelve percent of the alerts were false alarms, most of them caused by loose mounting brackets. [1]",
+   "problems": [],
+   "duration_ms": 85
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Exact reference",
+   "question": "What does section 14.1 say?",
+   "answer": "The agreement starts on 1 February 2024 and runs for three years. [1] It renews for one year at a time unless a party objects 60 days before the renewal date. [1]",
+   "problems": [],
+   "duration_ms": 2
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Exact reference",
+   "question": "What does Article 6 require?",
+   "answer": "Personal data of residents must be stored inside the Union. [1] A copy may be kept elsewhere only for disaster recovery and only in encrypted form. [1]",
+   "problems": [],
+   "duration_ms": 56
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Exact reference",
+   "question": "What does Article 23 say?",
+   "answer": "Infringements are punished with fines of up to 3 percent of annual worldwide turnover. [1]",
+   "problems": [],
+   "duration_ms": 92
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Exact reference",
+   "question": "What does error E-17 mean?",
+   "answer": "Error E-17 means that the pump is running dry. [1]",
+   "problems": [],
+   "duration_ms": 88
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Exact reference",
+   "question": "What was changed in CHG-4475?",
+   "answer": "CHG-4475 restored the previous connection limit. [1] It was approved by Tomas Lindqvist on 14 March 2025. [1]",
+   "problems": [],
+   "duration_ms": 25
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Exact reference",
+   "question": "What does clause 14.2 say?",
+   "answer": "Either party may terminate the agreement without cause by giving ninety days written notice. [1] Fees for work completed before the termination date remain payable. [1]",
+   "problems": [],
+   "duration_ms": 2
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Several parts",
+   "question": "Compare the late delivery penalty and the scope of the Nordwind and Castellan agreements.",
+   "answer": "For late delivery, Nordwind Components pays a penalty of 2 percent of the order value for each week of delay, up to a maximum of 10 percent. [1] Nordwind Components delivers electronic controllers and sensors to Halcyon Industries under this agreement. [2] For late delivery, Castellan Drives pays a penalty of 1 percent of the order value for each week of delay, up to a maximum of 5 percent. [3] Castellan Drives delivers electric motors to Halcyon Industries under this agreement. [4]",
+   "problems": [],
+   "duration_ms": 267
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Several parts",
+   "question": "How did the number of employees change between 2024 and 2025?",
+   "answer": "Halcyon Industries employed 2,310 people at the end of 2024. [1] Halcyon Industries employed 2,480 people at the end of 2025. [2]",
+   "problems": [],
+   "duration_ms": 245
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Several parts",
+   "question": "How fast must a security incident be reported, and what does error E-31 mean?",
+   "answer": "Suspected security incidents must be reported to the Data Protection Officer (DPO) within one hour of discovery. [1] Error E-31 means that the controller has lost its network connection. [2]",
+   "problems": [],
+   "duration_ms": 235
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Several parts",
+   "question": "Which account received money from ACC-1042, and who holds it?",
+   "answer": "Account ACC-1042 transferred 48,000 dollars to account ACC-3310. [1] Account ACC-1042 is held by Larkfield Trading. [2]",
+   "problems": [
+    "the answer lacks \"Omar Haddad\""
+   ],
+   "duration_ms": 173
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Several parts",
+   "question": "Compare the layer thickness of the ceramic and polymer coatings.",
+   "answer": "The laboratory coated 40 steel impellers with a ceramic layer of 80 micrometres and exposed them to salt spray at 35 degrees. [1] The ceramic coating cracked in thermal shock tests above 300 degrees. [2] Long-term field data is not available yet. [2] The coating kept its colour and stayed flexible. [3] The laboratory coated 40 steel impellers with an epoxy polymer layer of 120 micrometres and exposed them to salt spray at 35 degrees. [4]",
+   "problems": [],
+   "duration_ms": 194
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Several parts",
+   "question": "What is the restocking fee, and how long does a pump take to ship?",
+   "answer": "A restocking fee of 10 percent applies to opened packages. [1] Pumps are built to order and ship in four to six weeks. [2]",
+   "problems": [],
+   "duration_ms": 259
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Relationships",
+   "question": "Which products contain parts made by Brightwater Castings?",
+   "answer": "Brightwater Castings manufactures the BC-12 housing. [1]",
+   "problems": [
+    "the answer lacks \"HX-200\""
+   ],
+   "duration_ms": 112
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Relationships",
+   "question": "Who does Daniel Osei report to?",
+   "answer": "Daniel Osei reports to Ingrid Solheim. [1]",
+   "problems": [],
+   "duration_ms": 20
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Relationships",
+   "question": "Which companies does Acme Holdings control?",
+   "answer": "Company linked to Acme Holdings: Borealis Shipping, Corvid Metals. [1] Acme Holdings owns Borealis Shipping (62 percent). Borealis Shipping owns Corvid Metals (100 percent). Corvid Metals registered at 3 Foundry Lane. [2]",
+   "problems": [],
+   "duration_ms": 65
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Relationships",
+   "question": "How are Larkfield Trading and Pinecrest Consulting connected?",
+   "answer": "ACC-7731 held by Pinecrest Consulting. ACC-3310 transferred to ACC-7731 (47,500 dollars). ACC-1042 transferred to ACC-3310 (48,000 dollars). ACC-1042 held by Larkfield Trading. [1] Pinecrest Consulting registered at 14 Quay Street. Larkfield Trading registered at 14 Quay Street. [2] Viktor Dahl owns Pinecrest Consulting (100 percent). Viktor Dahl director of Larkfield Trading. [3]",
+   "problems": [],
+   "duration_ms": 133
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Relationships",
+   "question": "Which systems does Daniel Osei look after?",
+   "answer": "System linked to Daniel Osei: Vibration Monitor. [1]",
+   "problems": [],
+   "duration_ms": 90
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Relationships",
+   "question": "Which systems depend on the Payment Gateway?",
+   "answer": "System linked to Payment Gateway: Ledger Service, Customer Portal. [1] Payment Gateway depends on Ledger Service. [2] Customer Portal depends on Payment Gateway. [3]",
+   "problems": [],
+   "duration_ms": 34
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Counts and totals",
+   "question": "How many late deliveries did Castellan Drives have in 2024?",
+   "answer": "Supplier: Castellan Drives, late deliveries: 5; supplier: Nordwind Components, late deliveries: 2; supplier: Brightwater Castings, late deliveries: 1. [1]",
+   "problems": [],
+   "duration_ms": 113
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Counts and totals",
+   "question": "What was the total revenue in Q1 2024?",
+   "answer": "Year: 2024, revenue million usd: 149. [1]",
+   "problems": [],
+   "duration_ms": 126
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Counts and totals",
+   "question": "How much did we spend with Castellan Drives in 2025?",
+   "answer": "Supplier: Castellan Drives, total spend usd: 902000; supplier: Nordwind Components, total spend usd: 315900; supplier: Brightwater Castings, total spend usd: 225000; supplier: Orlo Seals, total spend usd: 54750. [1]",
+   "problems": [],
+   "duration_ms": 115
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Counts and totals",
+   "question": "How many support tickets were about controller faults?",
+   "answer": "Category: Late delivery, support tickets: 14; category: Leaking seal, support tickets: 9; category: Controller fault, support tickets: 6; category: Invoice question, support tickets: 4. [1]",
+   "problems": [],
+   "duration_ms": 112
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Counts and totals",
+   "question": "How much revenue did the pumps segment make in 2024?",
+   "answer": "Segment: Pumps, revenue million usd: 504; segment: Services, revenue million usd: 136. [1]",
+   "problems": [],
+   "duration_ms": 111
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Counts and totals",
+   "question": "Which supplier do we spend the most with?",
+   "answer": "Supplier: Castellan Drives, total spend usd: 1738000; supplier: Nordwind Components, total spend usd: 600600; supplier: Brightwater Castings, total spend usd: 460000; supplier: Orlo Seals, total spend usd: 124500. [1]",
+   "problems": [],
+   "duration_ms": 102
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Charts, scans, recordings",
+   "question": "How high was revenue in Q4 according to the bar chart?",
+   "answer": "Values shown in the chart: Q1: 173; Q2: 183; Q3: 193; Q4: 201. [1]",
+   "problems": [],
+   "duration_ms": 67
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Charts, scans, recordings",
+   "question": "How accurate was the pressure sensor in the results table?",
+   "answer": "Method: Pressure sensor; Accuracy: 88.4 percent; Median detection time: 19 minutes. [1]",
+   "problems": [],
+   "duration_ms": 138
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Charts, scans, recordings",
+   "question": "Which tool does the torque table list for the sensor mount?",
+   "answer": "Fastener: Sensor mount; Torque: 4 newton metres; Tool: Hex key 4. [1]",
+   "problems": [],
+   "duration_ms": 157
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Charts, scans, recordings",
+   "question": "Where are the goods from the scanned delivery note stored?",
+   "answer": "Stored in: Warehouse 4, row C. [1]",
+   "problems": [],
+   "duration_ms": 93
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Charts, scans, recordings",
+   "question": "What did revenue rise to according to the earnings call?",
+   "answer": "Revenue rose to $193 million. [1]",
+   "problems": [],
+   "duration_ms": 113
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Charts, scans, recordings",
+   "question": "Which component comes first in the cooling loop diagram?",
+   "answer": "Labels from left to right and top to bottom: HX-350 cooling loop, Intake filter, Booster pump, Heat exchanger, Return valve. [1] Figure 1. [1] Diagram of the cooling loop. [1]",
+   "problems": [],
+   "duration_ms": 108
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Not in the documents",
+   "question": "What is the boiling point of copper?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 69
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Not in the documents",
+   "question": "How many employees does Verden Bank have?",
+   "answer": "The bank identifies every person who owns 50 percent or more of a corporate customer. [1] The bank identifies every person who owns 25 percent or more of a corporate customer. [2]",
+   "problems": [
+    "it answered without evidence"
+   ],
+   "duration_ms": 118
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Not in the documents",
+   "question": "What is the email address of Priya Raman?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 49
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Not in the documents",
+   "question": "What does error E-99 mean?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 46
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Not in the documents",
+   "question": "How much does the HX-200 weigh?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 141
+  },
+  {
+   "architecture": "adaptive",
+   "kind": "Not in the documents",
+   "question": "When was Nordwind Components founded?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 50
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Plain fact",
+   "question": "How many days per week can staff work from home?",
+   "answer": "Staff may work from home up to three days per week. [1]",
+   "problems": [],
+   "duration_ms": 855
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Plain fact",
+   "question": "How long are security logs kept?",
+   "answer": "Security logs are kept for 400 days. [1]",
+   "problems": [],
+   "duration_ms": 418
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Plain fact",
+   "question": "How many items does a list endpoint return per page?",
+   "answer": "List endpoints return 50 items per page. [1]",
+   "problems": [],
+   "duration_ms": 436
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Plain fact",
+   "question": "How much did free cash flow reach in the investor report?",
+   "answer": "Free cash flow reached 83 million dollars. [1]",
+   "problems": [],
+   "duration_ms": 521
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Plain fact",
+   "question": "How many pumps took part in the predictive maintenance trial?",
+   "answer": "The trial followed 64 pumps at nine customer sites for nine months. [1] Maintenance visits fell from 6.1 to 4.4 per pump. [2]",
+   "problems": [],
+   "duration_ms": 350
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Plain fact",
+   "question": "What bolt torque does the HX-200 need during installation?",
+   "answer": "Tighten the four housing bolts to 12 newton metres in a cross pattern. [1]",
+   "problems": [],
+   "duration_ms": 433
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Different wording",
+   "question": "Is there money for taking a training course?",
+   "answer": "Every employee has a learning budget of 1,200 dollars per year for courses, books and conferences. [1]",
+   "problems": [],
+   "duration_ms": 409
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Different wording",
+   "question": "Where does the firm settle legal fights with Meridian?",
+   "answer": "Disputes are resolved by arbitration in London. [1]",
+   "problems": [],
+   "duration_ms": 437
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Different wording",
+   "question": "Does the polymer layer survive hot water?",
+   "answer": "The polymer coating softens above 140 degrees and is not suitable for hot water pumps. [1]",
+   "problems": [],
+   "duration_ms": 381
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Different wording",
+   "question": "What should I send along when something breaks under guarantee?",
+   "answer": "Open a warranty claim in the customer portal and attach a photo of the serial number plate. [1]",
+   "problems": [],
+   "duration_ms": 492
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Different wording",
+   "question": "How big can a bank transfer be today before extra checks kick in at Verden?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"10,000 euros\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 466
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Different wording",
+   "question": "What caused the false warnings during the sensor study?",
+   "answer": "Twelve percent of the alerts were false alarms, most of them caused by loose mounting brackets. [1]",
+   "problems": [],
+   "duration_ms": 401
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Exact reference",
+   "question": "What does section 14.1 say?",
+   "answer": "The agreement starts on 1 February 2024 and runs for three years. [1] It renews for one year at a time unless a party objects 60 days before the renewal date. [1]",
+   "problems": [],
+   "duration_ms": 310
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Exact reference",
+   "question": "What does Article 6 require?",
+   "answer": "Personal data of residents must be stored inside the Union. [1] A copy may be kept elsewhere only for disaster recovery and only in encrypted form. [1]",
+   "problems": [],
+   "duration_ms": 329
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Exact reference",
+   "question": "What does Article 23 say?",
+   "answer": "Infringements are punished with fines of up to 3 percent of annual worldwide turnover. [1]",
+   "problems": [],
+   "duration_ms": 320
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Exact reference",
+   "question": "What does error E-17 mean?",
+   "answer": "Error E-17 means that the pump is running dry. [1]",
+   "problems": [],
+   "duration_ms": 270
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Exact reference",
+   "question": "What was changed in CHG-4475?",
+   "answer": "CHG-4475 restored the previous connection limit. [1] It was approved by Tomas Lindqvist on 14 March 2025. [1]",
+   "problems": [],
+   "duration_ms": 368
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Exact reference",
+   "question": "What does clause 14.2 say?",
+   "answer": "Either party may terminate the agreement without cause by giving ninety days written notice. [1] Fees for work completed before the termination date remain payable. [1]",
+   "problems": [],
+   "duration_ms": 274
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Several parts",
+   "question": "Compare the late delivery penalty and the scope of the Nordwind and Castellan agreements.",
+   "answer": "For late delivery, Nordwind Components pays a penalty of 2 percent of the order value for each week of delay, up to a maximum of 10 percent. [1] Nordwind Components delivers electronic controllers and sensors to Halcyon Industries under this agreement. [2] For late delivery, Castellan Drives pays a penalty of 1 percent of the order value for each week of delay, up to a maximum of 5 percent. [3] Castellan Drives delivers electric motors to Halcyon Industries under this agreement. [4]",
+   "problems": [],
+   "duration_ms": 393
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Several parts",
+   "question": "How did the number of employees change between 2024 and 2025?",
+   "answer": "Halcyon Industries employed 2,310 people at the end of 2024. [1] Halcyon Industries employed 2,480 people at the end of 2025. [2]",
+   "problems": [],
+   "duration_ms": 428
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Several parts",
+   "question": "How fast must a security incident be reported, and what does error E-31 mean?",
+   "answer": "Suspected security incidents must be reported to the Data Protection Officer (DPO) within one hour of discovery. [1] Error E-31 means that the controller has lost its network connection. [2]",
+   "problems": [],
+   "duration_ms": 429
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Several parts",
+   "question": "Which account received money from ACC-1042, and who holds it?",
+   "answer": "Account ACC-1042 transferred 48,000 dollars to account ACC-3310. [1] Account ACC-1042 is held by Larkfield Trading. [2]",
+   "problems": [
+    "the answer lacks \"Omar Haddad\""
+   ],
+   "duration_ms": 475
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Several parts",
+   "question": "Compare the layer thickness of the ceramic and polymer coatings.",
+   "answer": "The laboratory coated 40 steel impellers with a ceramic layer of 80 micrometres and exposed them to salt spray at 35 degrees. [1] The coating kept its colour and stayed flexible. [2] The laboratory coated 40 steel impellers with an epoxy polymer layer of 120 micrometres and exposed them to salt spray at 35 degrees. [3]",
+   "problems": [],
+   "duration_ms": 523
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Several parts",
+   "question": "What is the restocking fee, and how long does a pump take to ship?",
+   "answer": "A restocking fee of 10 percent applies to opened packages. [1] Pumps are built to order and ship in four to six weeks. [2]",
+   "problems": [],
+   "duration_ms": 589
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Relationships",
+   "question": "Which products contain parts made by Brightwater Castings?",
+   "answer": "Brightwater Castings manufactures the BC-12 housing. [1]",
+   "problems": [
+    "the answer lacks \"HX-200\""
+   ],
+   "duration_ms": 402
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Relationships",
+   "question": "Who does Daniel Osei report to?",
+   "answer": "Daniel Osei reports to Ingrid Solheim. [1]",
+   "problems": [],
+   "duration_ms": 341
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Relationships",
+   "question": "Which companies does Acme Holdings control?",
+   "answer": "Elena Marsh owns 80 percent of Acme Holdings. [1] Acme Holdings owns 62 percent of Borealis Shipping. [1] Elena Marsh is a director of Acme Holdings. [2]",
+   "problems": [
+    "the answer lacks \"Corvid Metals\""
+   ],
+   "duration_ms": 392
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Relationships",
+   "question": "How are Larkfield Trading and Pinecrest Consulting connected?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"14 Quay Street|Viktor Dahl\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 345
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Relationships",
+   "question": "Which systems does Daniel Osei look after?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"Vibration Monitor\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 347
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Relationships",
+   "question": "Which systems depend on the Payment Gateway?",
+   "answer": "The Payment Gateway depends on the Ledger Service. [1] The Customer Portal depends on the Payment Gateway. [1]",
+   "problems": [],
+   "duration_ms": 353
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Counts and totals",
+   "question": "How many late deliveries did Castellan Drives have in 2024?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"Castellan Drives, late deliveries: 5|5 late|five late\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 294
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Counts and totals",
+   "question": "What was the total revenue in Q1 2024?",
+   "answer": "Values shown in the chart: Q1: 173; Q2: 183; Q3: 193; Q4: 201. [1] Revenue reached 640 million dollars in 2024. [2]",
+   "problems": [
+    "the answer lacks \"149\""
+   ],
+   "duration_ms": 349
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Counts and totals",
+   "question": "How much did we spend with Castellan Drives in 2025?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"902000|902,000\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 284
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Counts and totals",
+   "question": "How many support tickets were about controller faults?",
+   "answer": "Account ACC-7731 logged in from device DEV-12. [1]",
+   "problems": [
+    "the answer lacks \"Controller fault, support tickets: 6|6 |six\""
+   ],
+   "duration_ms": 370
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Counts and totals",
+   "question": "How much revenue did the pumps segment make in 2024?",
+   "answer": "Pumps contributed 504 million dollars and services contributed 136 million dollars. [1]",
+   "problems": [],
+   "duration_ms": 337
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Counts and totals",
+   "question": "Which supplier do we spend the most with?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [
+    "the answer lacks \"supplier: Castellan Drives, total spend\"",
+    "it declined to answer"
+   ],
+   "duration_ms": 373
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Charts, scans, recordings",
+   "question": "How high was revenue in Q4 according to the bar chart?",
+   "answer": "Values shown in the chart: Q1: 173; Q2: 183; Q3: 193; Q4: 201. [1]",
+   "problems": [],
+   "duration_ms": 69
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Charts, scans, recordings",
+   "question": "How accurate was the pressure sensor in the results table?",
+   "answer": "Method: Pressure sensor; Accuracy: 88.4 percent; Median detection time: 19 minutes. [1]",
+   "problems": [],
+   "duration_ms": 261
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Charts, scans, recordings",
+   "question": "Which tool does the torque table list for the sensor mount?",
+   "answer": "Fastener: Sensor mount; Torque: 4 newton metres; Tool: Hex key 4. [1]",
+   "problems": [],
+   "duration_ms": 185
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Charts, scans, recordings",
+   "question": "Where are the goods from the scanned delivery note stored?",
+   "answer": "Stored in: Warehouse 4, row C. [1]",
+   "problems": [],
+   "duration_ms": 51
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Charts, scans, recordings",
+   "question": "What did revenue rise to according to the earnings call?",
+   "answer": "Revenue rose to $193 million. [1]",
+   "problems": [],
+   "duration_ms": 61
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Charts, scans, recordings",
+   "question": "Which component comes first in the cooling loop diagram?",
+   "answer": "Labels from left to right and top to bottom: HX-350 cooling loop, Intake filter, Booster pump, Heat exchanger, Return valve. [1] Figure 1. [1] Diagram of the cooling loop. [1]",
+   "problems": [],
+   "duration_ms": 86
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Not in the documents",
+   "question": "What is the boiling point of copper?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 482
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Not in the documents",
+   "question": "How many employees does Verden Bank have?",
+   "answer": "The bank identifies every person who owns 50 percent or more of a corporate customer. [1] The bank identifies every person who owns 25 percent or more of a corporate customer. [2]",
+   "problems": [
+    "it answered without evidence"
+   ],
+   "duration_ms": 409
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Not in the documents",
+   "question": "What is the email address of Priya Raman?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 302
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Not in the documents",
+   "question": "What does error E-99 mean?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 340
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Not in the documents",
+   "question": "How much does the HX-200 weigh?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 453
+  },
+  {
+   "architecture": "multimodal",
+   "kind": "Not in the documents",
+   "question": "When was Nordwind Components founded?",
+   "answer": "I could not find this in the knowledge base.",
+   "problems": [],
+   "duration_ms": 318
+  }
+ ]
+}

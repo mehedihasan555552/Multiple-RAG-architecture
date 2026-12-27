@@ -1,0 +1,81 @@
+[project]
+name = "multiple-rag-architecture"
+version = "1.0.0"
+description = "Nine RAG architectures behind one Django + django-bolt API, orchestrated with LangGraph and LangChain."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    # Web
+    "django>=6.1,<6.2",
+    "django-bolt>=0.14,<0.15",
+    "python-dotenv>=1.0",
+    # Orchestration and models
+    "langchain>=1.7,<2",
+    "langchain-anthropic>=1.9,<2",
+    "langchain-chroma>=1.2,<2",
+    "langchain-core>=1.9,<2",
+    "langchain-text-splitters>=1.2,<2",
+    "langgraph>=1.3,<2",
+    # Retrieval
+    "chromadb>=1.5,<2",
+    "fastembed>=0.10,<0.11",
+    "networkx>=3.5",
+    "numpy>=2.2",
+    "py-rust-stemmers>=0.1",
+    "rank-bm25>=0.2.2",
+    "sqlglot>=27",
+    # Document, image, audio and video ingestion
+    "av>=15,<18", # faster-whisper 1.2 passes an argument that PyAV 18+ no longer accepts
+    "faster-whisper>=1.2,<2",
+    "pdfplumber>=0.11",
+    "pillow>=11",
+    "pytesseract>=0.3.13",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9",
+    "pytest-cov>=7",
+    "pytest-django>=4.12",
+    "ruff>=0.15",
+]
+assets = [
+    # Only needed to regenerate the sample media and the README images.
+    "matplotlib>=3.10",
+    "reportlab>=4.4",
+]
+
+[tool.uv]
+package = false
+default-groups = ["dev"]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings_test"
+python_files = ["test_*.py"]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+    "live: calls a real LLM provider. Skipped unless RAG_LIVE_LLM is set.",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+extend-exclude = ["**/migrations/*"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "DJ", "S", "PT", "C4"]
+ignore = [
+    "E501",   # the formatter wraps code; long strings and regular expressions stay readable on one line
+    "RUF012", # Django declares mutable class attributes by design
+    "S101",   # assert is fine in tests and for type narrowing
+]
+allowed-confusables = ["×", "÷", "–", "’"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S"]
+"scripts/*" = ["S"]
+
+[tool.coverage.run]
+source = ["apps", "config"]
+omit = ["*/migrations/*"]
